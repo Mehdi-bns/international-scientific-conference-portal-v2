@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ISCP 2024 - International Scientific Conference Portal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Work+Sans:wght@300;400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#271900",
+                    "inverse-surface": "#2e3132",
+                    "on-tertiary-fixed-variant": "#5f4100",
+                    "inverse-primary": "#b2c8ed",
+                    "on-surface": "#191c1d",
+                    "tertiary-fixed": "#ffdeaa",
+                    "surface-bright": "#f8f9fa",
+                    "on-primary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "primary-container": "#0f2744",
+                    "on-error": "#ffffff",
+                    "primary": "#001229",
+                    "secondary": "#006a6a",
+                    "primary-fixed": "#d4e3ff",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed-dim": "#b2c8ed",
+                    "secondary-fixed": "#94f2f2",
+                    "on-primary-fixed-variant": "#324866",
+                    "on-primary-container": "#798fb1",
+                    "tertiary-container": "#352300",
+                    "inverse-on-surface": "#f0f1f2",
+                    "surface-variant": "#e1e3e4",
+                    "on-tertiary-container": "#b68523",
+                    "on-primary-fixed": "#021c39",
+                    "secondary-fixed-dim": "#78d6d5",
+                    "surface-tint": "#4a5f7f",
+                    "surface-container-high": "#e7e8e9",
+                    "on-background": "#191c1d",
+                    "on-secondary-fixed": "#002020",
+                    "on-secondary-fixed-variant": "#004f50",
+                    "on-secondary": "#ffffff",
+                    "tertiary": "#1b1000",
+                    "tertiary-fixed-dim": "#f5bd58",
+                    "surface-container": "#edeeef",
+                    "surface-dim": "#d9dadb",
+                    "surface-container-low": "#f3f4f5",
+                    "background": "#f8f9fa",
+                    "surface-container-highest": "#e1e3e4",
+                    "error": "#ba1a1a",
+                    "outline": "#74777e",
+                    "surface": "#f8f9fa",
+                    "on-tertiary": "#ffffff",
+                    "outline-variant": "#c4c6ce",
+                    "on-surface-variant": "#44474d",
+                    "error-container": "#ffdad6",
+                    "on-secondary-container": "#007070",
+                    "secondary-container": "#94f2f2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Work Sans"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Work Sans', sans-serif; background-color: #f8f9fa; color: #191c1d; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .headline-font { font-family: 'Manrope', sans-serif; }
+        .label-font { font-family: 'Inter', sans-serif; }
+        .glass-nav { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(20px); }
+        .premium-gradient { background: linear-gradient(135deg, #001229 0%, #0f2744 100%); }
+        .hero-pattern { background-image: radial-gradient(circle at 2px 2px, rgba(121, 143, 177, 0.1) 1px, transparent 0); background-size: 40px 40px; }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="selection:bg-tertiary-fixed-dim selection:text-on-tertiary-fixed">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 glass-nav shadow-sm">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+<div class="font-['Manrope'] font-bold text-2xl tracking-tighter text-blue-950">ISCP 2024</div>
+<div class="hidden md:flex items-center gap-8 font-['Work_Sans'] font-medium text-sm tracking-tight">
+<a class="text-blue-900 border-b-2 border-blue-900 pb-1" href="#">Home</a>
+<a class="text-slate-600 hover:text-blue-800 transition-all duration-300" href="#">Speakers</a>
+<a class="text-slate-600 hover:text-blue-800 transition-all duration-300" href="#">Agenda</a>
+<a class="text-slate-600 hover:text-blue-800 transition-all duration-300" href="#">Committee</a>
+<a class="text-slate-600 hover:text-blue-800 transition-all duration-300" href="#">Explorer</a>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden sm:flex gap-4 text-sm font-medium">
+<button class="text-slate-600 hover:text-blue-800 transition-colors">Login</button>
+<button class="text-slate-600 hover:text-blue-800 transition-colors">Sign Up</button>
+</div>
+<button class="bg-primary-container text-white px-6 py-2.5 rounded-xl font-medium text-sm hover:translate-y-[-2px] hover:shadow-lg transition-all duration-300">Register</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-surface-bright animate-fade-in">
+<div class="absolute inset-0 hero-pattern opacity-50"></div>
+<div class="absolute -top-24 -right-24 w-96 h-96 bg-primary-fixed/20 blur-3xl rounded-full"></div>
+<div class="absolute bottom-24 -left-24 w-72 h-72 bg-tertiary-fixed/10 blur-3xl rounded-full"></div>
+<div class="max-w-7xl mx-auto px-8 w-full grid md:grid-cols-2 gap-16 items-center relative z-10">
+<div class="space-y-8">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 bg-primary-fixed text-on-primary-fixed rounded-full text-xs font-semibold tracking-wider uppercase label-font">
+<span class="material-symbols-outlined text-[14px]" data-icon="calendar_today">calendar_today</span>
+                        Oct 15-18, 2024 • Zurich, Switzerland
+                    </div>
+<h1 class="headline-font font-extrabold text-5xl lg:text-7xl text-primary tracking-tighter leading-[1.1]">
+                        International <span class="text-on-primary-container">Scientific</span> Conference 2024
+                    </h1>
+<p class="text-xl text-on-surface-variant max-w-xl font-light leading-relaxed">
+                        Advancing Global Research through Collaborative Innovation. Join the world's leading minds in an interdisciplinary journey toward sustainable futures.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="premium-gradient text-white px-8 py-4 rounded-xl font-semibold shadow-lg hover:shadow-primary-container/30 transition-all hover:-translate-y-1 active:scale-95">Register Now</button>
+<button class="bg-surface-container-highest/20 text-primary px-8 py-4 rounded-xl font-semibold hover:bg-surface-container-highest transition-all hover:-translate-y-1">Submit Paper</button>
+</div>
+</div>
+<div class="hidden md:block relative">
+<div class="aspect-square rounded-3xl overflow-hidden shadow-2xl relative z-10 hover:shadow-3xl transition-shadow duration-500">
+<img class="w-full h-full object-cover" data-alt="Modern architectural glass building reflecting a clear blue sky with researchers walking in a bright open courtyard at golden hour" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-BSLjvEaTLtOiUmAD4S_VO0zTD6faOA0kw5TAWJY16qP_pklc6zlr9Qu1hStB4DmjbABKJcwEh6GOF4c0lbR6kmvAANWcD_mCvACVUjnGcr7b-Swvj6ETidZ2qaio9rPSoEMqWOU_MlanR9maNhRub01N8CWNZ4m-6BoLmga2p3yNoDXLg2of4rMFmN1oADv1pdWVD2W-ooP385SgRBrlCFjiOOkaqpxfjNPW3kLj7FD0kUrbb5lRBCjeC7eqbOkYv7Bgvr4JNP6I"/>
+</div>
+<!-- Decorative Floating Card -->
+<div class="absolute -bottom-10 -left-10 bg-white p-6 rounded-2xl shadow-xl z-20 max-w-[240px] hover:-translate-y-2 transition-transform duration-300">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed-dim flex items-center justify-center">
+<span class="material-symbols-outlined text-on-tertiary-fixed" data-icon="lightbulb">lightbulb</span>
+</div>
+<span class="font-bold headline-font text-primary">Key Focus</span>
+</div>
+<p class="text-sm text-on-surface-variant font-medium">Interdisciplinary AI &amp; Global Sustainability Frameworks</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Countdown Section -->
+<section class="bg-primary-container py-16 animate-fade-in" style="animation-delay: 0.2s;">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+<div>
+<div class="text-5xl headline-font font-extrabold text-tertiary-fixed-dim tracking-tighter mb-2">124</div>
+<div class="text-on-primary-container text-sm uppercase tracking-widest font-semibold">Days to Event</div>
+</div>
+<div>
+<div class="text-5xl headline-font font-extrabold text-tertiary-fixed-dim tracking-tighter mb-2">450+</div>
+<div class="text-on-primary-container text-sm uppercase tracking-widest font-semibold">Speakers</div>
+</div>
+<div>
+<div class="text-5xl headline-font font-extrabold text-tertiary-fixed-dim tracking-tighter mb-2">82</div>
+<div class="text-on-primary-container text-sm uppercase tracking-widest font-semibold">Countries</div>
+</div>
+<div>
+<div class="text-5xl headline-font font-extrabold text-tertiary-fixed-dim tracking-tighter mb-2">1.2k</div>
+<div class="text-on-primary-container text-sm uppercase tracking-widest font-semibold">Submissions</div>
+</div>
+</div>
+</section>
+<!-- Themes Section -->
+<section class="py-24 bg-surface-container-low animate-fade-in" style="animation-delay: 0.3s;">
+<div class="max-w-7xl mx-auto px-8">
+<div class="mb-16">
+<h2 class="headline-font font-extrabold text-4xl lg:text-5xl text-primary mb-6">Core Research Themes</h2>
+<p class="text-on-surface-variant text-lg max-w-2xl leading-relaxed">Exploring the frontiers of science through four primary pillars of innovation for 2024.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Theme Card 1 -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl hover:-translate-y-2 hover:shadow-xl transition-all duration-300">
+<div class="w-14 h-14 bg-secondary-container rounded-2xl flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-on-secondary-container text-2xl" data-icon="psychology">psychology</span>
+</div>
+<h3 class="headline-font font-bold text-2xl mb-4 text-primary">AI Ethics</h3>
+<p class="text-on-surface-variant text-base leading-relaxed">Navigating the moral landscape of generative intelligence and automated decision systems.</p>
+</div>
+<!-- Theme Card 2 -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl hover:-translate-y-2 hover:shadow-xl transition-all duration-300">
+<div class="w-14 h-14 bg-primary-fixed rounded-2xl flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-on-primary-fixed text-2xl" data-icon="eco">eco</span>
+</div>
+<h3 class="headline-font font-bold text-2xl mb-4 text-primary">Renewable Energy</h3>
+<p class="text-on-surface-variant text-base leading-relaxed">Next-generation storage solutions and smart grid integration for global carbon neutrality.</p>
+</div>
+<!-- Theme Card 3 -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl hover:-translate-y-2 hover:shadow-xl transition-all duration-300">
+<div class="w-14 h-14 bg-tertiary-fixed rounded-2xl flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-on-tertiary-fixed text-2xl" data-icon="database">database</span>
+</div>
+<h3 class="headline-font font-bold text-2xl mb-4 text-primary">Data Science</h3>
+<p class="text-on-surface-variant text-base leading-relaxed">Advanced analytics and causal inference in high-dimensional biological datasets.</p>
+</div>
+<!-- Theme Card 4 -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl hover:-translate-y-2 hover:shadow-xl transition-all duration-300">
+<div class="w-14 h-14 bg-error-container rounded-2xl flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-on-error-container text-2xl" data-icon="shield">shield</span>
+</div>
+<h3 class="headline-font font-bold text-2xl mb-4 text-primary">Cybersecurity</h3>
+<p class="text-on-surface-variant text-base leading-relaxed">Quantum-resistant cryptography and behavioral biometrics in decentralized networks.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Speakers Section -->
+<section class="py-24 bg-surface animate-fade-in" style="animation-delay: 0.4s;">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-6">
+<div>
+<h2 class="headline-font font-extrabold text-4xl lg:text-5xl text-primary mb-6">Distinguished Speakers</h2>
+<p class="text-on-surface-variant text-lg max-w-xl leading-relaxed">Meet the visionaries leading our keynote sessions and specialized workshops.</p>
+</div>
+<button class="text-secondary font-semibold hover:underline flex items-center gap-2 group">
+                    View all Speakers
+                    <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+<!-- Speaker 1 -->
+<div class="group hover:-translate-y-2 transition-transform duration-300">
+<div class="aspect-[4/5] rounded-3xl overflow-hidden mb-6 relative shadow-lg group-hover:shadow-2xl transition-shadow duration-300">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Professional portrait of a female scientist in a white laboratory setting with soft lighting and sophisticated academic look" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQytPmClK_ddYYuW8JSrdMgAaWDO8OR_NrQ3ZKG3jWGTR-mZNItguVXCOY_6BncOvN_LKBc2E-43XujusL6kamX6qnQofW2F_Wiut6sLPJr4ARjF-CURM3zwvR_3v_A9U665Oh7HdamqcdVcfaRuzmiYxOZsyMVkOtRdg3azEOOfozEltSnzE2r1sShjdUVJ_G6pw9toamoSbG8g-Sc9TCksagetIeicubhcC9dmVN9P27zQbCswnbaHj96cGblHCo1Oxdg4dFMbKB"/>
+</div>
+<h4 class="headline-font font-bold text-2xl text-primary mb-1">Dr. Elena Vos</h4>
+<p class="text-secondary font-semibold mb-3">Oxford University</p>
+<p class="text-on-surface-variant text-base leading-relaxed">Keynote: The Future of Quantum Biological Computing</p>
+</div>
+<!-- Speaker 2 -->
+<div class="group hover:-translate-y-2 transition-transform duration-300">
+<div class="aspect-[4/5] rounded-3xl overflow-hidden mb-6 relative shadow-lg group-hover:shadow-2xl transition-shadow duration-300">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Distinguished mature male researcher in a modern office with glass walls, natural lighting, and intelligent expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgYrY1vbi5yycqe_QT0-8aGXkMdDYJpBzDBLR2YbYQydQpkhN4mFs_L2MXGWwCveoy5Yr05vMOhJwNFSr2hxyXyONjfbqzuPTBY_BpXYQqWLtsh55bxKowI6tdo9itr4u_qdAKgnvRfV5mbbVn0vnFZP51rp_qcVjJpACdGCpKSoAc1KnfdrerTr_XbRiq-ztKS2klZSb69V2CAOnZ3rMdUAJgdMu-4dRk80vk957Mm72Ldks0__HvkxQxScngDy4JJY4Huv35LJuz"/>
+</div>
+<h4 class="headline-font font-bold text-2xl text-primary mb-1">Prof. Julian Grant</h4>
+<p class="text-secondary font-semibold mb-3">ETH Zurich</p>
+<p class="text-on-surface-variant text-base leading-relaxed">Keynote: Decarbonizing Global Industry Frameworks</p>
+</div>
+<!-- Speaker 3 -->
+<div class="group hover:-translate-y-2 transition-transform duration-300">
+<div class="aspect-[4/5] rounded-3xl overflow-hidden mb-6 relative shadow-lg group-hover:shadow-2xl transition-shadow duration-300">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Accomplished female academic smiling warmly in a library setting with stacks of books in a blurred background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZpxYfGLKBTWVBGzylmG6SM5-c_oTgITU_MzSemNr5azJFW_UfeV8xf1b0Ym3CJK97_1SRVPXXMHCFmbcKjg3hrWtBObGVP94HYbrgLRYR6SmS3UCa_hPOAY1PUOO4nZe9jn7FZriWgkf3IK9D01Vu6dnEcondsrIpmtduro9NE_PJGy6OcdakQ7pQc5X0KkvY0fGVm0-CBo5C4MX1fvMfr_MBLIeody0PEEyjp6GiV7s0LALW96JPQaii4cp85omgUNP2053B-O6v"/>
+</div>
+<h4 class="headline-font font-bold text-2xl text-primary mb-1">Dr. Sarah Chen</h4>
+<p class="text-secondary font-semibold mb-3">MIT Media Lab</p>
+<p class="text-on-surface-variant text-base leading-relaxed">Keynote: Ethics of Neural-Linked Collaborative Systems</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Highlights (Bento Grid) -->
+<section class="py-24 bg-surface-container-low animate-fade-in" style="animation-delay: 0.5s;">
+<div class="max-w-7xl mx-auto px-8">
+<h2 class="headline-font font-extrabold text-4xl lg:text-5xl text-primary mb-12">Conference Highlights</h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-[280px]">
+<!-- Key Dates -->
+<div class="md:col-span-8 bg-primary-container rounded-3xl p-12 flex flex-col justify-between text-white overflow-hidden relative hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+<div class="relative z-10">
+<h3 class="headline-font font-bold text-3xl mb-10">Crucial Milestones</h3>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-8">
+<div>
+<p class="text-on-primary-container text-xs uppercase tracking-widest font-bold mb-2">Submission</p>
+<p class="text-2xl font-bold">May 30, 2024</p>
+</div>
+<div>
+<p class="text-on-primary-container text-xs uppercase tracking-widest font-bold mb-2">Review Result</p>
+<p class="text-2xl font-bold">July 15, 2024</p>
+</div>
+<div>
+<p class="text-on-primary-container text-xs uppercase tracking-widest font-bold mb-2">Final Camera-Ready</p>
+<p class="text-2xl font-bold">Aug 20, 2024</p>
+</div>
+</div>
+</div>
+<div class="absolute -right-10 -bottom-10 opacity-10">
+<span class="material-symbols-outlined text-[240px]" data-icon="event">event</span>
+</div>
+</div>
+<!-- Publication -->
+<div class="md:col-span-4 bg-tertiary-fixed text-on-tertiary-fixed rounded-3xl p-12 hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+<span class="material-symbols-outlined text-5xl mb-6" data-icon="library_books">library_books</span>
+<h3 class="headline-font font-bold text-2xl mb-4">Publication Opportunities</h3>
+<p class="text-on-tertiary-fixed-variant leading-relaxed font-medium text-lg">Selected papers will be indexed in leading IEEE and ACM journals with high impact factors.</p>
+</div>
+<!-- Workshop -->
+<div class="md:col-span-4 bg-white rounded-3xl p-12 flex flex-col justify-between group cursor-pointer border border-transparent hover:border-outline-variant/30 hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+<div>
+<h3 class="headline-font font-bold text-2xl mb-4 text-primary">Global Networking</h3>
+<p class="text-on-surface-variant text-base leading-relaxed">Connect with 1,500+ peers in specialized networking lounges.</p>
+</div>
+<div class="flex justify-between items-center mt-6">
+<span class="text-secondary font-bold text-base">Learn more</span>
+<span class="material-symbols-outlined text-secondary group-hover:translate-x-2 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Location -->
+<div class="md:col-span-8 bg-surface-container-highest rounded-3xl overflow-hidden relative group hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+<img class="w-full h-full object-cover absolute inset-0 group-hover:scale-105 transition-transform duration-700" data-alt="Panoramic scenic view of Zurich, Switzerland with the Limmat river and historical clock towers under a soft evening sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGxqccL6vGZ72tqFOTv_WxjGoTt7Z1XI2i6cFfs-WfOZkqLxTex7XLMsJJQmhH79D62bHSJ7wASJiLWJpgHUIDi04zi26j1j1WRkz6pn9wBdmYyP9RSqqrU2SgrhhdB-IFBkhHjXy1p3KroUd0gPdZJYy_OHgNBxZx5JkeOaoJSwZM0sM6tGWioAFVVfKMLUtV4x34RgINH9OpH00dqftvQsLSQnd7-TA2CBh20npBdSwQxTUWG1j82yH3_tYlUzRatrPdH-xne9hW"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/40 to-transparent"></div>
+<div class="absolute bottom-12 left-12 text-white">
+<h3 class="headline-font font-bold text-4xl mb-3">Venue: Zurich, CH</h3>
+<p class="text-white/90 text-lg max-w-lg">Experience the world's most innovative city during the peak autumn season.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Quick Actions -->
+<section class="py-24 bg-primary overflow-hidden relative animate-fade-in" style="animation-delay: 0.6s;">
+<div class="max-w-7xl mx-auto px-8 relative z-10 flex flex-col lg:flex-row items-center justify-between gap-12">
+<div class="text-center lg:text-left max-w-2xl">
+<h2 class="headline-font font-extrabold text-4xl lg:text-5xl text-white mb-6 tracking-tight">Secure your place at ISCP 2024</h2>
+<p class="text-on-primary-container text-xl leading-relaxed">Early bird registration ends in 14 days. Don't miss the global gathering.</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-6 w-full lg:w-auto">
+<button class="bg-tertiary-fixed text-on-tertiary-fixed px-10 py-5 rounded-2xl font-bold text-lg hover:scale-105 transition-transform shadow-xl w-full sm:w-auto">Get Tickets</button>
+<button class="bg-white/10 text-white border border-white/20 px-10 py-5 rounded-2xl font-bold text-lg hover:bg-white/20 transition-all w-full sm:w-auto">Download Brochure</button>
+</div>
+</div>
+<!-- Abstract background shape -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] aspect-square bg-blue-900/20 rounded-full blur-[120px]"></div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant/30 py-20 mt-12 animate-fade-in" style="animation-delay: 0.7s;">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 mb-16">
+<div class="md:col-span-4">
+<div class="font-['Manrope'] font-extrabold text-2xl text-primary mb-6 tracking-tighter">ISCP 2024</div>
+<p class="text-on-surface-variant font-['Work_Sans'] text-base leading-relaxed max-w-sm">Pioneering global research through shared intelligence and cross-border innovation since 2008.</p>
+</div>
+<div class="md:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-12">
+<div>
+<h4 class="font-['Inter'] text-sm uppercase tracking-widest font-bold mb-8 text-primary">Contact Us</h4>
+<ul class="space-y-5 text-base font-['Work_Sans'] text-on-surface-variant">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-[20px] text-secondary" data-icon="mail">mail</span> <a class="hover:text-primary transition-colors" href="mailto:info@iscp2024.org">info@iscp2024.org</a></li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-[20px] text-secondary" data-icon="call">call</span> <a class="hover:text-primary transition-colors" href="tel:+41441234567">+41 44 123 45 67</a></li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-[20px] text-secondary" data-icon="location_on">location_on</span> Zurich, Switzerland</li>
+</ul>
+</div>
+<div>
+<h4 class="font-['Inter'] text-sm uppercase tracking-widest font-bold mb-8 text-primary">Quick Links</h4>
+<ul class="space-y-5 text-base font-['Work_Sans']">
+<li><a class="text-on-surface-variant hover:text-primary font-medium transition-colors" href="#">Submit Abstract</a></li>
+<li><a class="text-on-surface-variant hover:text-primary font-medium transition-colors" href="#">Travel Grants</a></li>
+<li><a class="text-on-surface-variant hover:text-primary font-medium transition-colors" href="#">Sponsorship</a></li>
+<li><a class="text-on-surface-variant hover:text-primary font-medium transition-colors" href="#">Media Kit</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-['Inter'] text-sm uppercase tracking-widest font-bold mb-8 text-primary">Legal</h4>
+<ul class="space-y-5 text-base font-['Work_Sans']">
+<li><a class="text-on-surface-variant hover:text-primary font-medium transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-primary font-medium transition-colors" href="#">Terms of Service</a></li>
+<li><a class="text-on-surface-variant hover:text-primary font-medium transition-colors" href="#">Ethics Statement</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="border-t border-outline-variant/30 pt-10 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="font-['Inter'] text-sm font-medium text-on-surface-variant">© 2024 International Scientific Conference Portal. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined" data-icon="public">public</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined" data-icon="share">share</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined" data-icon="school">school</span></a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

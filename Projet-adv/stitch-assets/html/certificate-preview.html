@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Certificate Preview | ISCP 2024</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Work+Sans:wght@400;500;600&amp;family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#271900",
+                        "inverse-surface": "#2e3132",
+                        "on-tertiary-fixed-variant": "#5f4100",
+                        "inverse-primary": "#b2c8ed",
+                        "on-surface": "#191c1d",
+                        "tertiary-fixed": "#ffdeaa",
+                        "surface-bright": "#f8f9fa",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#0f2744",
+                        "on-error": "#ffffff",
+                        "primary": "#001229",
+                        "secondary": "#006a6a",
+                        "primary-fixed": "#d4e3ff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#b2c8ed",
+                        "secondary-fixed": "#94f2f2",
+                        "on-primary-fixed-variant": "#324866",
+                        "on-primary-container": "#798fb1",
+                        "tertiary-container": "#352300",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-variant": "#e1e3e4",
+                        "on-tertiary-container": "#b68523",
+                        "on-primary-fixed": "#021c39",
+                        "secondary-fixed-dim": "#78d6d5",
+                        "surface-tint": "#4a5f7f",
+                        "surface-container-high": "#e7e8e9",
+                        "on-background": "#191c1d",
+                        "on-secondary-fixed": "#002020",
+                        "on-secondary-fixed-variant": "#004f50",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#1b1000",
+                        "tertiary-fixed-dim": "#f5bd58",
+                        "surface-container": "#edeeef",
+                        "surface-dim": "#d9dadb",
+                        "surface-container-low": "#f3f4f5",
+                        "background": "#f8f9fa",
+                        "surface-container-highest": "#e1e3e4",
+                        "error": "#ba1a1a",
+                        "outline": "#74777e",
+                        "surface": "#f8f9fa",
+                        "on-tertiary": "#ffffff",
+                        "outline-variant": "#c4c6ce",
+                        "on-surface-variant": "#44474d",
+                        "error-container": "#ffdad6",
+                        "on-secondary-container": "#007070",
+                        "secondary-container": "#94f2f2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Work Sans"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-header {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+        }
+        .certificate-border {
+            border: 20px solid transparent;
+            border-image: linear-gradient(to bottom right, #f5bd58, #0f2744, #f5bd58) 1;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<div class="flex min-h-screen">
+<!-- SideNavBar -->
+<aside class="hidden md:flex flex-col py-6 px-4 gap-4 h-screen w-64 fixed left-0 top-0 bg-slate-50 border-r-0 z-40 transition-all duration-300 ease-in-out">
+<div class="flex items-center gap-3 px-2 mb-6">
+<div class="w-10 h-10 rounded-xl bg-primary-container flex items-center justify-center text-white shadow-sm">
+<span class="material-symbols-outlined">school</span>
+</div>
+<span class="font-headline font-bold text-lg text-blue-950">ISCP 2024</span>
+</div>
+<div class="flex flex-col gap-2">
+<a class="flex items-center gap-3 py-2.5 px-4 text-slate-500 hover:bg-slate-100 rounded-lg transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-body text-sm">Overview</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 px-4 text-slate-500 hover:bg-slate-100 rounded-lg transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="font-body text-sm">Submissions</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 px-4 text-slate-500 hover:bg-slate-100 rounded-lg transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">rate_review</span>
+<span class="font-body text-sm">Reviews</span>
+</a>
+<!-- Active Navigation: Program (Mapping to Program/Certificate) -->
+<a class="flex items-center gap-3 py-2.5 px-4 bg-blue-50 text-blue-900 font-semibold rounded-lg transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">workspace_premium</span>
+<span class="font-body text-sm">Program</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 px-4 text-slate-500 hover:bg-slate-100 rounded-lg transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-body text-sm">Settings</span>
+</a>
+</div>
+<div class="mt-auto pt-6 border-t border-slate-200/50">
+<div class="flex items-center gap-3 px-2 mb-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden">
+<img alt="User Avatar" class="w-full h-full object-cover" data-alt="professional portrait of a male lead researcher in his 40s wearing a crisp white shirt against a neutral studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRkqsaAoot6ZyGICL3aje4bGaslAMzn4Eh6T9X8JKJWMQ2bj4_OchYfL_8mrGGCQCxzSSdtReaFU7JBR8Oq0Xjcq-qTNLOoDNnL9Fwb_yQgFym2PY1zaubKK_5mWjg7BrMJFICpqW0gK0dcEzlvOJFajSEblL_P5Z7iVLWmwn_OVboMR4kBPsquR6uUP9gkv5HVlYjLQOClm-NNXAlJ6tPtxaVjIbO9NNZOkWR2OuKGhBAdH5aSPwILlRRNRrTR266gUpVbUedTLXN"/>
+</div>
+<div>
+<p class="font-headline font-bold text-sm text-blue-950">Dr. Alex Smith</p>
+<p class="font-label text-xs text-slate-500">Lead Researcher</p>
+</div>
+</div>
+<a class="flex items-center gap-3 py-2 px-4 text-slate-500 hover:bg-slate-100 rounded-lg text-sm" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span>Logout</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 md:ml-64 min-h-screen bg-surface-container-low">
+<!-- Header -->
+<header class="glass-header fixed top-0 right-0 left-0 md:left-64 h-20 flex items-center justify-between px-8 z-30 shadow-sm">
+<h1 class="font-headline font-extrabold text-2xl tracking-tighter text-blue-950">Certificate Preview</h1>
+<div class="flex gap-4">
+<button class="bg-primary-container text-white px-6 py-2.5 rounded-xl font-body font-medium flex items-center gap-2 transition-all duration-300 hover:opacity-90 active:scale-95 shadow-sm">
+<span class="material-symbols-outlined">download</span>
+                        Download PDF
+                    </button>
+</div>
+</header>
+<!-- Page Content -->
+<div class="pt-28 pb-16 px-8 max-w-6xl mx-auto">
+<!-- Status & Verification Banner -->
+<div class="mb-10 bg-surface-container-lowest rounded-xl p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-sm border border-outline-variant/15">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div>
+<h2 class="font-headline font-bold text-xl text-blue-950">Verification Successful</h2>
+<p class="font-body text-on-surface-variant mt-1">You are eligible for the attendance certificate. Your participation has been verified for all sessions of ISCP 2024.</p>
+</div>
+</div>
+<div class="flex flex-col gap-1 items-end">
+<span class="inline-flex items-center px-4 py-1.5 rounded-full bg-secondary-container text-on-secondary-container text-xs font-label font-bold uppercase tracking-wider">Verified Participant</span>
+<p class="text-xs text-on-surface-variant/70 italic">Verified on Nov 14, 2024</p>
+</div>
+</div>
+<!-- Certificate Workspace -->
+<div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+<!-- Sidebar Controls (Left) -->
+<div class="lg:col-span-1 space-y-6">
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm">
+<h3 class="font-headline font-bold text-sm text-blue-950 mb-4 uppercase tracking-widest">Details</h3>
+<div class="space-y-4">
+<div>
+<label class="font-label text-xs font-bold text-on-surface-variant block mb-1">RECIPIENT NAME</label>
+<p class="font-body text-blue-900 font-medium">Dr. Alex Smith</p>
+</div>
+<div>
+<label class="font-label text-xs font-bold text-on-surface-variant block mb-1">CONFERENCE</label>
+<p class="font-body text-blue-900 font-medium leading-tight">Intl. Scientific Conference Portal 2024</p>
+</div>
+<div>
+<label class="font-label text-xs font-bold text-on-surface-variant block mb-1">CREDITS EARNED</label>
+<p class="font-body text-blue-900 font-medium">18.5 Continuing Education Units</p>
+</div>
+</div>
+</div>
+<div class="bg-primary-container text-white rounded-xl p-6 shadow-md relative overflow-hidden group">
+<div class="absolute -right-4 -bottom-4 w-24 h-24 bg-white/10 rounded-full blur-2xl group-hover:bg-white/20 transition-all"></div>
+<h3 class="font-headline font-bold text-sm mb-4 uppercase tracking-widest text-on-primary-container">Next Steps</h3>
+<p class="font-body text-sm leading-relaxed mb-4 text-on-primary-container">You can now share your achievement directly on professional networks or print the official version.</p>
+<button class="w-full bg-tertiary-fixed-dim text-on-tertiary-fixed font-headline font-bold py-3 rounded-lg text-sm transition-all hover:translate-x-1 active:scale-95">
+                                Add to LinkedIn
+                            </button>
+</div>
+</div>
+<!-- Certificate Area (Right/Main) -->
+<div class="lg:col-span-3">
+<div class="bg-surface-container-lowest shadow-2xl rounded-sm p-4 md:p-12 relative overflow-hidden">
+<!-- Background Pattern Overlay -->
+<div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: radial-gradient(#0f2744 1px, transparent 1px); background-size: 30px 30px;"></div>
+<!-- The Official Certificate Content -->
+<div class="certificate-border relative bg-white p-8 md:p-16 flex flex-col items-center text-center">
+<div class="mb-8">
+<span class="material-symbols-outlined text-blue-900 text-6xl" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+<h3 class="font-headline font-extrabold text-3xl md:text-5xl text-blue-950 mb-4 tracking-tighter uppercase">Certificate of Attendance</h3>
+<p class="font-body text-slate-500 italic text-lg mb-8">This is to certify that</p>
+<div class="mb-8">
+<h4 class="font-headline font-bold text-4xl md:text-5xl text-blue-900 border-b-2 border-slate-200 pb-2 inline-block px-12">Dr. Alex Smith</h4>
+</div>
+<p class="font-body text-slate-600 max-w-xl text-lg leading-relaxed mb-12">
+                                    has successfully attended and participated in the <span class="font-bold text-blue-950">International Scientific Conference Portal 2024</span>, held virtually and on-site from November 10th to 14th, 2024.
+                                </p>
+<div class="grid grid-cols-2 md:grid-cols-3 w-full items-end gap-8 mt-4">
+<div class="flex flex-col items-center">
+<div class="w-32 h-16 flex items-center justify-center mb-2">
+<img alt="Signature" class="opacity-80 grayscale" data-alt="faded elegant cursive signature in dark ink on textured ivory paper surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6jQD0CHapF4zep6eqXNNdlsceD6QeHPG5cnmdtu23P1c95jIM9kX-edCmw926yg94_M6kjhrIQAmRU6KlNzGs_Z8Uy-RRXj5vSpF7HVLFYyxBsyT8jssUMrcttfzm7wSiQlWKf9uKPV8jiCZCryGow14pQ2jxhWz40F9e0pGep1HPB1HbpXwoTZV8ch0iH_Th9k7ApHirb-Qu1_sz_rE-ScRNMvM5glIE1OvrIFTRAePM5G0cUH3fK4oekkEH7k2Mja4UkCQVElAK"/>
+</div>
+<div class="w-full border-t border-slate-300 pt-2">
+<p class="font-label text-[10px] font-bold text-slate-800 uppercase tracking-widest">DR. MARTHA VAUGHN</p>
+<p class="font-label text-[9px] text-slate-500 uppercase">Conference Chair</p>
+</div>
+</div>
+<div class="hidden md:flex flex-col items-center justify-center relative">
+<div class="w-24 h-24 rounded-full border-4 border-tertiary-fixed-dim bg-white flex items-center justify-center shadow-lg relative z-10">
+<div class="w-20 h-20 rounded-full border border-dashed border-tertiary-fixed-dim flex flex-col items-center justify-center text-center">
+<span class="text-[8px] font-bold text-tertiary-fixed-dim uppercase leading-none">OFFICIAL SEAL</span>
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-xl my-1">verified</span>
+<span class="text-[7px] font-bold text-tertiary-fixed-dim uppercase leading-none">ISCP 2024</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-center">
+<div class="w-32 h-16 flex items-center justify-center mb-2">
+<img alt="Signature" class="opacity-80 grayscale scale-x-[-1]" data-alt="faded elegant cursive signature in dark ink on textured ivory paper surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQixEXy6k1XQHXqzZ2BIglOMtQ8CJUHcE5cbYJY20stlXNd3ifkEDdZxMMuiXSWlCp7Sgdw_oYg0q893i0Z6omMBpsV3EX3PPdrDqS0ruycU-kaC3BkUnuR1bHgpikzvSSqEgf6PcFq7qonC6_cG1g1JM2e_vJrgQFGiTOW9BzE0xoiPT04ng55UUpM9lFyVSUypPtvvi_GZxQO2RBz2eSXUbwY8c0gGl1vMduW87YSrCzTa25vF268p8u72H4wLi3F4iGOm4AZwGZ"/>
+</div>
+<div class="w-full border-t border-slate-300 pt-2">
+<p class="font-label text-[10px] font-bold text-slate-800 uppercase tracking-widest">DR. JONATHAN REED</p>
+<p class="font-label text-[9px] text-slate-500 uppercase">Secretary General</p>
+</div>
+</div>
+</div>
+<div class="mt-16 text-[9px] font-label text-slate-400 tracking-[0.2em] uppercase">
+                                    Certificate ID: ISCP-2024-AS-7749-V2
+                                </div>
+</div>
+</div>
+<div class="mt-8 flex justify-center gap-4">
+<button class="bg-surface-container-highest/20 text-primary px-8 py-3 rounded-xl font-body font-semibold flex items-center gap-2 transition-all hover:bg-slate-200">
+<span class="material-symbols-outlined">print</span>
+                                Print Version
+                            </button>
+<button class="bg-primary text-white px-8 py-3 rounded-xl font-body font-semibold flex items-center gap-2 transition-all hover:opacity-90 shadow-lg">
+<span class="material-symbols-outlined">save</span>
+                                Save to Vault
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="w-full mt-20 bg-blue-950 text-white">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto px-8 py-16">
+<div class="col-span-1 md:col-span-1">
+<span class="font-headline font-extrabold text-xl text-yellow-500">ISCP 2024</span>
+<p class="font-body text-slate-400 text-xs mt-4 normal-case tracking-normal">The premier global forum for interdisciplinary scientific research and collaboration.</p>
+</div>
+<div>
+<h4 class="font-label text-xs uppercase tracking-widest text-slate-400 mb-6">Quick Links</h4>
+<ul class="space-y-3">
+<li><a class="font-label text-xs uppercase tracking-widest text-slate-400 hover:text-white underline-offset-4 hover:underline" href="#">Contact Us</a></li>
+<li><a class="font-label text-xs uppercase tracking-widest text-slate-400 hover:text-white underline-offset-4 hover:underline" href="#">Social Media</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label text-xs uppercase tracking-widest text-slate-400 mb-6">Policies</h4>
+<ul class="space-y-3">
+<li><a class="font-label text-xs uppercase tracking-widest text-slate-400 hover:text-white underline-offset-4 hover:underline" href="#">Privacy Policy</a></li>
+<li><a class="font-label text-xs uppercase tracking-widest text-slate-400 hover:text-white underline-offset-4 hover:underline" href="#">Location</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label text-xs uppercase tracking-widest text-slate-400 mb-6">Status</h4>
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-green-500"></div>
+<span class="font-label text-[10px] uppercase tracking-widest text-slate-400">All Systems Operational</span>
+</div>
+</div>
+</div>
+<div class="border-t border-white/5 py-8 text-center">
+<p class="font-label text-xs uppercase tracking-widest text-slate-500">© 2024 International Scientific Conference Portal. All rights reserved.</p>
+</div>
+</footer>
+</main>
+</div>
+</body></html>

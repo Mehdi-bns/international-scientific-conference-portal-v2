@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Login | ISCP 2024</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Work+Sans:wght@300;400;500;600&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#271900",
+                        "inverse-surface": "#2e3132",
+                        "on-tertiary-fixed-variant": "#5f4100",
+                        "inverse-primary": "#b2c8ed",
+                        "on-surface": "#191c1d",
+                        "tertiary-fixed": "#ffdeaa",
+                        "surface-bright": "#f8f9fa",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#0f2744",
+                        "on-error": "#ffffff",
+                        "primary": "#001229",
+                        "secondary": "#006a6a",
+                        "primary-fixed": "#d4e3ff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#b2c8ed",
+                        "secondary-fixed": "#94f2f2",
+                        "on-primary-fixed-variant": "#324866",
+                        "on-primary-container": "#798fb1",
+                        "tertiary-container": "#352300",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-variant": "#e1e3e4",
+                        "on-tertiary-container": "#b68523",
+                        "on-primary-fixed": "#021c39",
+                        "secondary-fixed-dim": "#78d6d5",
+                        "surface-tint": "#4a5f7f",
+                        "surface-container-high": "#e7e8e9",
+                        "on-background": "#191c1d",
+                        "on-secondary-fixed": "#002020",
+                        "on-secondary-fixed-variant": "#004f50",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#1b1000",
+                        "tertiary-fixed-dim": "#f5bd58",
+                        "surface-container": "#edeeef",
+                        "surface-dim": "#d9dadb",
+                        "surface-container-low": "#f3f4f5",
+                        "background": "#f8f9fa",
+                        "surface-container-highest": "#e1e3e4",
+                        "error": "#ba1a1a",
+                        "outline": "#74777e",
+                        "surface": "#f8f9fa",
+                        "on-tertiary": "#ffffff",
+                        "outline-variant": "#c4c6ce",
+                        "on-surface-variant": "#44474d",
+                        "error-container": "#ffdad6",
+                        "on-secondary-container": "#007070",
+                        "secondary-container": "#94f2f2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Work Sans"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface overflow-hidden">
+<main class="flex min-h-screen">
+<!-- Left Section: Abstract Academic Graphic -->
+<section class="hidden lg:flex w-1/2 relative flex-col justify-between p-12 bg-primary-container overflow-hidden">
+<!-- Background Pattern Overlay -->
+<div class="absolute inset-0 opacity-20" data-alt="abstract neural network lines and geometric nodes glowing subtly in deep navy blue space with soft light gradients" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA7rCaB43mh5KG6ueYm-zHnBeIVaclmiNmX3FUyLVghm2F0D0v8178ubLuzrV-dHmTmzoRWmJ8nWxDe6-45CnLvrtkz4_dS9rJVBO4wnytZXXZZrf28SwnprBWASo8OLIzSCpqa_dUEvSWBIyBXjyK8q5UNSJaafMvd4bGZ3akc-Tgxo6VpZAnGs6Q89BrMf2bcfMh-VndSt1Jylm9ziQh8H3ErsXPByzY8S6yHespaofaRB78eZCW8gOG2IOo6cgUZbD1RKrL5It_Z'); background-size: cover; background-position: center;">
+</div>
+<!-- Branding Container -->
+<div class="relative z-10">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 bg-tertiary-fixed-dim rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+</div>
+<span class="font-headline font-bold text-3xl tracking-tighter text-white">ISCP 2024</span>
+</div>
+</div>
+<!-- Hero Message -->
+<div class="relative z-10 max-w-lg">
+<h1 class="font-headline font-extrabold text-5xl leading-tight text-white mb-6">
+                    Advancing Global <span class="text-tertiary-fixed-dim">Research</span> &amp; Innovation.
+                </h1>
+<p class="text-on-primary-container text-lg font-light leading-relaxed">
+                    Access the International Scientific Conference Portal to manage your submissions, review global research, and connect with academic leaders.
+                </p>
+</div>
+<!-- Footer Quote (Editorial Touch) -->
+<div class="relative z-10 border-l-2 border-tertiary-fixed-dim pl-6 py-2">
+<p class="italic text-on-primary-container text-sm">
+                    "Knowledge is the light that guides humanity toward a sustainable future."
+                </p>
+</div>
+</section>
+<!-- Right Section: Login Form -->
+<section class="w-full lg:w-1/2 bg-surface-container-low flex items-center justify-center p-8 md:p-24">
+<div class="w-full max-w-md">
+<!-- Mobile Branding (Hidden on Desktop) -->
+<div class="lg:hidden flex items-center gap-3 mb-12">
+<div class="w-10 h-10 bg-primary-container rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-xl">account_balance</span>
+</div>
+<span class="font-headline font-bold text-xl tracking-tighter text-primary">ISCP 2024</span>
+</div>
+<div class="mb-10">
+<h2 class="font-headline font-bold text-3xl text-primary mb-2">Welcome Back</h2>
+<p class="text-on-surface-variant font-body">Please enter your academic credentials to proceed.</p>
+</div>
+<form class="space-y-6">
+<!-- Email Field -->
+<div class="space-y-2">
+<label class="font-label text-sm font-semibold tracking-wide text-on-surface-variant uppercase" for="email">Email Address</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline-variant">mail</span>
+<input class="w-full h-14 pl-12 pr-4 bg-surface-container-lowest border-none rounded-xl text-on-surface placeholder:text-outline focus:ring-2 focus:ring-primary-container transition-all shadow-sm" id="email" placeholder="dr.smith@university.edu" type="email"/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="space-y-2">
+<div class="flex justify-between items-center">
+<label class="font-label text-sm font-semibold tracking-wide text-on-surface-variant uppercase" for="password">Password</label>
+<a class="font-label text-xs font-semibold text-secondary hover:text-on-secondary-container transition-colors" href="#">Forgot Password?</a>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline-variant">lock</span>
+<input class="w-full h-14 pl-12 pr-4 bg-surface-container-lowest border-none rounded-xl text-on-surface placeholder:text-outline focus:ring-2 focus:ring-primary-container transition-all shadow-sm" id="password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<!-- Options -->
+<div class="flex items-center">
+<input class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary-container bg-surface-container-lowest" id="remember" type="checkbox"/>
+<label class="ml-3 font-body text-sm text-on-surface-variant" for="remember">Remember me for 30 days</label>
+</div>
+<!-- CTA -->
+<button class="w-full h-14 bg-gradient-to-r from-primary to-primary-container text-on-primary font-headline font-bold text-lg rounded-xl shadow-lg hover:shadow-primary-container/20 hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center justify-center gap-2" type="submit">
+                        Login
+                        <span class="material-symbols-outlined">login</span>
+</button>
+</form>
+<!-- Footer Links -->
+<div class="mt-12 text-center pt-8 border-t border-surface-variant">
+<p class="font-body text-on-surface-variant">
+                        New researcher? 
+                        <a class="font-bold text-primary hover:text-secondary underline underline-offset-4 decoration-2 decoration-tertiary-fixed-dim transition-all" href="#">
+                            Register for an account
+                        </a>
+</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Background Decoration for Right Panel -->
+<div class="fixed top-0 right-0 -z-10 w-64 h-64 bg-tertiary-fixed-dim/10 blur-[100px] rounded-full"></div>
+<div class="fixed bottom-0 right-1/4 -z-10 w-96 h-96 bg-primary-fixed/20 blur-[120px] rounded-full"></div>
+</body></html>

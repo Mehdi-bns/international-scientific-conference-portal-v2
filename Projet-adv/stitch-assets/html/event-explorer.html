@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ISCP 2024 - Explorer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "error": "#ba1a1a",
+                        "secondary": "#006a6a",
+                        "on-primary-fixed-variant": "#324866",
+                        "background": "#faf9fc",
+                        "inverse-on-surface": "#f2f0f3",
+                        "on-secondary-fixed-variant": "#004f50",
+                        "surface-container-highest": "#e3e2e5",
+                        "surface-bright": "#faf9fc",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c4c6ce",
+                        "surface-container-low": "#f5f3f6",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed-dim": "#78d6d5",
+                        "on-surface": "#1b1c1e",
+                        "tertiary-fixed": "#ffdeaa",
+                        "primary-fixed-dim": "#b2c8ed",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed": "#021c39",
+                        "surface-dim": "#dbd9dc",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#5f4100",
+                        "outline": "#74777e",
+                        "on-secondary-container": "#007070",
+                        "primary": "#001229",
+                        "surface": "#faf9fc",
+                        "on-tertiary-container": "#b68523",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#271900",
+                        "on-secondary-fixed": "#002020",
+                        "surface-container": "#efedf0",
+                        "inverse-surface": "#303033",
+                        "primary-container": "#0f2744",
+                        "surface-tint": "#4a5f7f",
+                        "inverse-primary": "#b2c8ed",
+                        "on-surface-variant": "#44474d",
+                        "secondary-fixed": "#94f2f2",
+                        "primary-fixed": "#d4e3ff",
+                        "tertiary": "#1b1000",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#94f2f2",
+                        "on-primary-container": "#798fb1",
+                        "surface-variant": "#e3e2e5",
+                        "surface-container-high": "#e9e7ea",
+                        "on-background": "#1b1c1e",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#352300",
+                        "tertiary-fixed-dim": "#f5bd58"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Manrope", "sans-serif"],
+                        "label": ["Manrope", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col pt-24">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-[#faf9fc]/85 backdrop-blur-lg dark:bg-[#001229]/85 font-['Manrope'] antialiased tracking-tight shadow-[0_12px_40px_rgba(15,39,68,0.08)]">
+<div class="flex justify-between items-center px-12 py-5 max-w-full mx-auto">
+<div class="text-xl font-extrabold tracking-tighter text-[#001229] dark:text-white">ISCP 2024</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-[#001229]/70 dark:text-[#f5f3f6]/70 font-medium hover:text-[#006a6a] hover:bg-[#f5f3f6] dark:hover:bg-[#0f2744] transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] px-3 py-2 rounded-lg" href="#">Home</a>
+<a class="text-[#001229]/70 dark:text-[#f5f3f6]/70 font-medium hover:text-[#006a6a] hover:bg-[#f5f3f6] dark:hover:bg-[#0f2744] transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] px-3 py-2 rounded-lg" href="#">Speakers</a>
+<a class="text-[#001229]/70 dark:text-[#f5f3f6]/70 font-medium hover:text-[#006a6a] hover:bg-[#f5f3f6] dark:hover:bg-[#0f2744] transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] px-3 py-2 rounded-lg" href="#">Agenda</a>
+<a class="text-[#001229]/70 dark:text-[#f5f3f6]/70 font-medium hover:text-[#006a6a] hover:bg-[#f5f3f6] dark:hover:bg-[#0f2744] transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] px-3 py-2 rounded-lg" href="#">Committee</a>
+<a class="text-[#006a6a] font-bold border-b-2 border-[#006a6a] pb-1 px-3 py-2" href="#">Explorer</a>
+</nav>
+<div class="flex items-center gap-4 hidden md:flex">
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-[#f5f3f6] dark:hover:bg-[#0f2744] text-[#001229] dark:text-[#f5f3f6] transition-all duration-250">
+<span class="material-symbols-outlined">login</span>
+</button>
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-[#f5f3f6] dark:hover:bg-[#0f2744] text-[#001229] dark:text-[#f5f3f6] transition-all duration-250 mr-2">
+<span class="material-symbols-outlined">person_add</span>
+</button>
+<button class="text-sm font-semibold text-on-surface hover:text-secondary transition-colors duration-250 active:scale-95 px-4 py-2">Submit Paper</button>
+<button class="bg-primary text-on-primary rounded-lg px-6 py-2.5 text-sm font-bold hover:bg-secondary transition-all duration-250 active:scale-95 shadow-sm">Register</button>
+</div>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<div class="bg-[#efedf0] dark:bg-[#0f2744] h-[1px] w-full absolute bottom-0"></div>
+</header>
+<main class="flex-grow flex flex-col">
+<!-- Hero Search Section -->
+<section class="bg-gradient-to-br from-primary to-primary-container text-on-primary py-24 px-6 md:px-12 relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 bg-[url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&amp;w=2070&amp;auto=format&amp;fit=crop')] bg-cover bg-center" data-alt="Abstract view of modern university architecture with clean lines and soft lighting"></div>
+<div class="max-w-5xl mx-auto relative z-10 flex flex-col items-center text-center">
+<h1 class="text-4xl md:text-5xl lg:text-[3.5rem] font-headline font-extrabold tracking-tight mb-6 text-on-primary">Discover ISCP Events</h1>
+<p class="text-lg md:text-xl text-primary-fixed-dim max-w-2xl mb-12 font-body">Explore keynotes, workshops, and panels tailored to advancing clinical pharmacy research and practice.</p>
+<!-- Search & Filter Bar -->
+<div class="w-full max-w-4xl bg-surface-container-lowest rounded-xl p-4 shadow-[0_12px_40px_rgba(15,39,68,0.15)] flex flex-col md:flex-row gap-4 items-center">
+<div class="flex-grow flex items-center bg-surface-container-high rounded-lg px-4 py-3 w-full group focus-within:border-b-2 focus-within:border-secondary transition-all">
+<span class="material-symbols-outlined text-outline mr-3">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-on-surface w-full placeholder:text-outline font-body text-base" placeholder="Search events, speakers, or topics..." type="text"/>
+</div>
+<div class="flex gap-4 w-full md:w-auto">
+<select class="bg-surface-container-high border-none rounded-lg text-on-surface font-body text-sm py-3 px-4 focus:ring-0 focus:border-b-2 focus:border-secondary flex-1 md:flex-none">
+<option>All Dates</option>
+<option>Day 1: Oct 12</option>
+<option>Day 2: Oct 13</option>
+<option>Day 3: Oct 14</option>
+</select>
+<select class="bg-surface-container-high border-none rounded-lg text-on-surface font-body text-sm py-3 px-4 focus:ring-0 focus:border-b-2 focus:border-secondary flex-1 md:flex-none">
+<option>All Types</option>
+<option>Keynote</option>
+<option>Workshop</option>
+<option>Panel Discussion</option>
+<option>Poster Session</option>
+</select>
+<button class="bg-tertiary-fixed-dim text-tertiary rounded-lg px-6 py-3 font-bold hover:brightness-105 transition-all shadow-sm shrink-0">
+                            Search
+                        </button>
+</div>
+</div>
+<!-- Quick Filters / Chips -->
+<div class="flex flex-wrap justify-center gap-3 mt-8">
+<span class="text-sm font-medium text-primary-fixed-dim mr-2 py-2">Trending:</span>
+<button class="bg-secondary-container text-on-secondary-container px-4 py-1.5 rounded-full text-sm font-bold shadow-sm transition-transform hover:scale-105">Pharmacogenomics</button>
+<button class="bg-surface-container/20 text-on-primary hover:bg-surface-container/40 px-4 py-1.5 rounded-full text-sm font-medium transition-colors backdrop-blur-sm border border-white/10">Digital Health</button>
+<button class="bg-surface-container/20 text-on-primary hover:bg-surface-container/40 px-4 py-1.5 rounded-full text-sm font-medium transition-colors backdrop-blur-sm border border-white/10">Ethics in AI</button>
+<button class="bg-surface-container/20 text-on-primary hover:bg-surface-container/40 px-4 py-1.5 rounded-full text-sm font-medium transition-colors backdrop-blur-sm border border-white/10">Oncology Updates</button>
+</div>
+</div>
+</section>
+<!-- Main Content -->
+<section class="max-w-7xl mx-auto px-6 md:px-12 py-16 w-full flex-grow">
+<div class="flex justify-between items-end mb-8">
+<div>
+<h2 class="text-2xl font-headline font-bold text-primary mb-2">Upcoming Sessions</h2>
+<p class="text-on-surface-variant font-body text-sm">Showing 24 events matching your criteria</p>
+</div>
+<div class="hidden sm:flex items-center gap-2">
+<span class="text-sm text-on-surface-variant font-medium">View:</span>
+<button class="p-2 bg-surface-container text-primary rounded-lg hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">grid_view</span></button>
+<button class="p-2 text-outline hover:bg-surface-container hover:text-primary rounded-lg transition-colors"><span class="material-symbols-outlined">view_list</span></button>
+</div>
+</div>
+<!-- Event Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<article class="bg-surface-container-lowest rounded-xl flex flex-col overflow-hidden group hover:shadow-[0_12px_40px_rgba(15,39,68,0.08)] hover:-translate-y-1 transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] relative border border-outline-variant/15">
+<div class="h-48 overflow-hidden relative">
+<img alt="Conference hall" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern conference hall with large audience and stage lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaHm1BwWfKaUAqN8C6-uU-dltAF05ukcx6XcA3DUNy_46prcqHVQAtwskaFvcWa-xu7Z0XPQRw3v-gm2cJc-gpyqdnhJwB4wWCnSpuHL6C2qfyc0Riz_3SwBFM1vNvc63iJftdZ7zWv3OrbUYxG_OmRs_nekwFAT54b9CpaXGTJ6V5uEAPF9AySwx7-T8J4gu7LuEPggHHs0E1oU12wI5TNVRlZxsLhFGKNzicxRyPhGHZiUCOsI9R9IdgbGJoxBDO0aRZq_VJYZuH"/>
+<div class="absolute top-4 left-4 bg-surface-container-lowest/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-secondary border border-white/20">Keynote</div>
+<div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<div class="absolute bottom-4 left-4 flex items-center text-on-primary gap-2">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+<span class="text-sm font-semibold">Oct 12, 09:00 AM</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center gap-2 mb-3">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="text-xs font-bold text-on-surface-variant uppercase tracking-wider">Digital Health</span>
+</div>
+<h3 class="text-xl font-headline font-bold text-primary leading-tight mb-3 group-hover:text-secondary transition-colors line-clamp-2">The Future of AI in Clinical Decision Support</h3>
+<p class="text-on-surface-variant font-body text-sm mb-6 line-clamp-3 flex-grow">Explore how machine learning algorithms are revolutionizing diagnostic accuracy and personalized treatment plans in high-stakes clinical environments.</p>
+<div class="flex items-center justify-between pt-4 border-t border-surface-container-high mt-auto">
+<div class="flex items-center gap-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-outline text-lg">location_on</span>
+<span>Main Auditorium</span>
+</div>
+<button class="text-secondary font-bold text-sm hover:text-primary transition-colors flex items-center gap-1 group-hover:translate-x-1 duration-250">
+                                Details <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="bg-surface-container-lowest rounded-xl flex flex-col overflow-hidden group hover:shadow-[0_12px_40px_rgba(15,39,68,0.08)] hover:-translate-y-1 transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] relative border border-outline-variant/15">
+<div class="h-48 overflow-hidden relative">
+<img alt="Team meeting" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Small group of medical professionals discussing around a modern table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWCn64c-OTY9o19mDgH5injAyTHnPPoYNdLFG0mnpDZOt5r9NEtMKdUnxTgLepk1DunvTwIR-SC_h_3WBwrGoQeirEe9KMPL0spN7MXXq-kqjk734DueNHwWuu_lqm_n-sTODFtbMS3ZG6aFv5-DaZ8HHyrEUXuPjCFZWKduoeMYiQwfxHLKaxpp4clyjGunkDEROJ4p7G3G59QVqS-CG5DAod81H5_B_YeOmnXcbEHrsLKFL7zdZadv-IcStACSfvsK0gaIB-7PaM"/>
+<div class="absolute top-4 left-4 bg-surface-container-lowest/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-tertiary-container border border-white/20">Workshop</div>
+<div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<div class="absolute bottom-4 left-4 flex items-center text-on-primary gap-2">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+<span class="text-sm font-semibold">Oct 12, 11:30 AM</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center gap-2 mb-3">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="text-xs font-bold text-on-surface-variant uppercase tracking-wider">Pharmacogenomics</span>
+</div>
+<h3 class="text-xl font-headline font-bold text-primary leading-tight mb-3 group-hover:text-secondary transition-colors line-clamp-2">Implementing Genomic Data in Pharmacy Practice</h3>
+<p class="text-on-surface-variant font-body text-sm mb-6 line-clamp-3 flex-grow">A hands-on workshop covering the practical integration of genomic testing results into daily therapeutic decision-making.</p>
+<div class="flex items-center justify-between pt-4 border-t border-surface-container-high mt-auto">
+<div class="flex items-center gap-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-outline text-lg">location_on</span>
+<span>Room 302-B</span>
+</div>
+<button class="text-secondary font-bold text-sm hover:text-primary transition-colors flex items-center gap-1 group-hover:translate-x-1 duration-250">
+                                Details <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="bg-surface-container-lowest rounded-xl flex flex-col overflow-hidden group hover:shadow-[0_12px_40px_rgba(15,39,68,0.08)] hover:-translate-y-1 transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] relative border border-outline-variant/15">
+<div class="h-48 overflow-hidden relative">
+<img alt="Panel discussion" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Panel of experts sitting on stage during a modern conference session" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdBX6S2zutZWLjH3iWwb1lwsdCf2tXug2PLSCjJ0eoLQXsr2GlVe5KQzGi0o5ESQTK74P_fp9fWXNoaedQNYp80gqRa8Xx-9kbNEpHMxDKdn0Ag2EZ-0LEDsTkkW1auD_lGx69QQU1_xahij1wmhN6r8FNpDsoUrgxCdkxC20qhSXAPjWrcKn1svm5ONQrcJbFC57YI8kI-m4Uuycy1XD5Cj61P4KLyGfe39CDS-UKCfy9DdUSM9TxcXmtbxtbaz6PeJI__Km3-G6T"/>
+<div class="absolute top-4 left-4 bg-surface-container-lowest/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-primary-fixed-dim border border-white/20">Panel</div>
+<div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<div class="absolute bottom-4 left-4 flex items-center text-on-primary gap-2">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+<span class="text-sm font-semibold">Oct 12, 02:00 PM</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center gap-2 mb-3">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="text-xs font-bold text-on-surface-variant uppercase tracking-wider">Ethics</span>
+</div>
+<h3 class="text-xl font-headline font-bold text-primary leading-tight mb-3 group-hover:text-secondary transition-colors line-clamp-2">Navigating Ethical Dilemmas in Rare Disease Treatments</h3>
+<p class="text-on-surface-variant font-body text-sm mb-6 line-clamp-3 flex-grow">Leading ethicists and clinicians discuss resource allocation, patient advocacy, and cost management in orphan drug therapies.</p>
+<div class="flex items-center justify-between pt-4 border-t border-surface-container-high mt-auto">
+<div class="flex items-center gap-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-outline text-lg">location_on</span>
+<span>Symposium Hall C</span>
+</div>
+<button class="text-secondary font-bold text-sm hover:text-primary transition-colors flex items-center gap-1 group-hover:translate-x-1 duration-250">
+                                Details <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+<!-- Pagination (Subtle) -->
+<div class="mt-12 flex justify-center">
+<button class="px-6 py-3 bg-surface-container rounded-lg text-primary font-bold hover:bg-surface-container-high transition-colors flex items-center gap-2 shadow-sm">
+                    Load More Events <span class="material-symbols-outlined">expand_more</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-[#0f2744] bg-[#001229] dark:bg-[#000a14] font-['Manrope'] text-sm tracking-normal text-[#faf9fc] dark:text-[#efedf0] none flex flex-col md:flex-row justify-between items-center px-16 py-12 gap-8 mt-auto">
+<div class="flex flex-col items-center md:items-start w-full">
+<div class="bg-[#0f2744] h-[1px] mb-8 w-full"></div>
+<div class="flex flex-col md:flex-row justify-between w-full items-center gap-6">
+<div class="text-lg font-bold text-[#D9A441]">ISCP 2024</div>
+<div class="text-[#faf9fc]/60 text-xs">© 2024 International Symposium on Clinical Pharmacy. Digital Athenaeum Edition.</div>
+<nav class="flex flex-wrap justify-center md:justify-end gap-6">
+<a class="text-[#faf9fc]/60 hover:text-[#faf9fc] hover:translate-x-1 transition-transform duration-250 focus:ring-2 focus:ring-[#006a6a] outline-none" href="#">Privacy Policy</a>
+<a class="text-[#faf9fc]/60 hover:text-[#faf9fc] hover:translate-x-1 transition-transform duration-250 focus:ring-2 focus:ring-[#006a6a] outline-none" href="#">Terms of Service</a>
+<a class="text-[#faf9fc]/60 hover:text-[#faf9fc] hover:translate-x-1 transition-transform duration-250 focus:ring-2 focus:ring-[#006a6a] outline-none" href="#">Contact Us</a>
+<a class="text-[#faf9fc]/60 hover:text-[#faf9fc] hover:translate-x-1 transition-transform duration-250 focus:ring-2 focus:ring-[#006a6a] outline-none" href="#">Sponsorship</a>
+</nav>
+</div>
+</div>
+</footer>
+</body></html>

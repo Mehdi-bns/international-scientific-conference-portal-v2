@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Speakers - ISCP 2024</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Work+Sans:wght@300;400;500;600&amp;family=Inter:wght@400;500;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed": "#271900",
+                      "inverse-surface": "#2e3132",
+                      "on-tertiary-fixed-variant": "#5f4100",
+                      "inverse-primary": "#b2c8ed",
+                      "on-surface": "#191c1d",
+                      "tertiary-fixed": "#ffdeaa",
+                      "surface-bright": "#f8f9fa",
+                      "on-primary": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "primary-container": "#0f2744",
+                      "on-error": "#ffffff",
+                      "primary": "#001229",
+                      "secondary": "#006a6a",
+                      "primary-fixed": "#d4e3ff",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-fixed-dim": "#b2c8ed",
+                      "secondary-fixed": "#94f2f2",
+                      "on-primary-fixed-variant": "#324866",
+                      "on-primary-container": "#798fb1",
+                      "tertiary-container": "#352300",
+                      "inverse-on-surface": "#f0f1f2",
+                      "surface-variant": "#e1e3e4",
+                      "on-tertiary-container": "#b68523",
+                      "on-primary-fixed": "#021c39",
+                      "secondary-fixed-dim": "#78d6d5",
+                      "surface-tint": "#4a5f7f",
+                      "surface-container-high": "#e7e8e9",
+                      "on-background": "#191c1d",
+                      "on-secondary-fixed": "#002020",
+                      "on-secondary-fixed-variant": "#004f50",
+                      "on-secondary": "#ffffff",
+                      "tertiary": "#1b1000",
+                      "tertiary-fixed-dim": "#f5bd58",
+                      "surface-container": "#edeeef",
+                      "surface-dim": "#d9dadb",
+                      "surface-container-low": "#f3f4f5",
+                      "background": "#f8f9fa",
+                      "surface-container-highest": "#e1e3e4",
+                      "error": "#ba1a1a",
+                      "outline": "#74777e",
+                      "surface": "#f8f9fa",
+                      "on-tertiary": "#ffffff",
+                      "outline-variant": "#c4c6ce",
+                      "on-surface-variant": "#44474d",
+                      "error-container": "#ffdad6",
+                      "on-secondary-container": "#007070",
+                      "secondary-container": "#94f2f2"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Manrope"],
+                      "body": ["Work Sans"],
+                      "label": ["Inter"]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-shadow-sm {
+            text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+        }
+      </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 dark:bg-slate-950/70 backdrop-blur-md shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+<div class="font-['Manrope'] font-bold text-2xl tracking-tighter text-blue-950 dark:text-white">
+                ISCP 2024
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-800 dark:hover:text-blue-200 font-['Work_Sans'] font-medium text-sm tracking-tight transition-all duration-300 ease-in-out hover:opacity-80" href="#">Home</a>
+<a class="text-blue-900 dark:text-blue-200 border-b-2 border-blue-900 dark:border-blue-200 pb-1 font-['Work_Sans'] font-medium text-sm tracking-tight transition-all duration-300 ease-in-out hover:opacity-80" href="#">Speakers</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-800 dark:hover:text-blue-200 font-['Work_Sans'] font-medium text-sm tracking-tight transition-all duration-300 ease-in-out hover:opacity-80" href="#">Agenda</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-800 dark:hover:text-blue-200 font-['Work_Sans'] font-medium text-sm tracking-tight transition-all duration-300 ease-in-out hover:opacity-80" href="#">Committee</a>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden lg:flex items-center gap-2 mr-4">
+<span class="material-symbols-outlined text-on-surface-variant">login</span>
+<span class="material-symbols-outlined text-on-surface-variant">person_add</span>
+</div>
+<button class="bg-primary-container text-white px-6 py-2.5 rounded-xl font-label text-sm font-semibold transition-all duration-300 hover:opacity-90 active:scale-95">Register</button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-20">
+<!-- Hero Header -->
+<header class="max-w-7xl mx-auto px-8 mb-16">
+<div class="relative overflow-hidden rounded-[2rem] bg-primary-container p-12 md:p-20 text-white">
+<div class="absolute inset-0 opacity-10 pointer-events-none" data-alt="abstract neural network lines and geometric patterns on a deep navy background symbolizing intellectual connectivity">
+<div class="w-full h-full bg-[radial-gradient(circle_at_30%_50%,rgba(255,255,255,0.1)_0%,transparent_70%)]"></div>
+</div>
+<div class="relative z-10 max-w-2xl">
+<nav class="flex mb-6 font-label text-xs uppercase tracking-[0.2em] text-on-primary-container">
+<span>Conference</span>
+<span class="mx-3 opacity-50">/</span>
+<span class="text-tertiary-fixed-dim">Academic Staff</span>
+</nav>
+<h1 class="font-headline font-extrabold text-5xl md:text-6xl tracking-tight leading-tight mb-6">
+                        Our Distinguished <span class="text-tertiary-fixed-dim">Speakers</span>
+</h1>
+<p class="text-lg md:text-xl text-on-primary-container font-light leading-relaxed">
+                        Engage with global thought leaders shaping the future of interdisciplinary scientific research and innovation.
+                    </p>
+</div>
+</div>
+</header>
+<!-- Search & Filter Bar -->
+<section class="max-w-7xl mx-auto px-8 mb-12">
+<div class="bg-surface-container-low rounded-2xl p-6 md:p-8 flex flex-col lg:flex-row gap-6 items-center">
+<div class="w-full lg:flex-1 relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full pl-12 pr-6 py-4 bg-surface-container-lowest border-none rounded-xl font-body text-on-surface focus:ring-2 focus:ring-primary/20 placeholder:text-outline-variant" placeholder="Search by name, affiliation or topic..." type="text"/>
+</div>
+<div class="flex flex-col sm:flex-row gap-4 w-full lg:w-auto">
+<div class="relative group min-w-[200px]">
+<label class="block font-label text-[10px] font-bold uppercase tracking-widest text-outline mb-1.5 ml-1">Theme</label>
+<select class="w-full appearance-none bg-surface-container-lowest border-none rounded-xl py-3.5 pl-5 pr-10 font-body text-sm focus:ring-2 focus:ring-primary/20">
+<option>All Themes</option>
+<option>Quantum Computing</option>
+<option>Biotechnology</option>
+<option>Artificial Intelligence</option>
+<option>Sustainable Energy</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 bottom-3 text-outline pointer-events-none">expand_more</span>
+</div>
+<div class="relative group min-w-[200px]">
+<label class="block font-label text-[10px] font-bold uppercase tracking-widest text-outline mb-1.5 ml-1">Country</label>
+<select class="w-full appearance-none bg-surface-container-lowest border-none rounded-xl py-3.5 pl-5 pr-10 font-body text-sm focus:ring-2 focus:ring-primary/20">
+<option>All Locations</option>
+<option>United States</option>
+<option>United Kingdom</option>
+<option>Germany</option>
+<option>Singapore</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 bottom-3 text-outline pointer-events-none">expand_more</span>
+</div>
+<button class="flex items-center justify-center gap-2 bg-primary text-white px-8 py-3.5 rounded-xl font-label text-sm font-semibold self-end transition-all hover:translate-y-[-2px] hover:shadow-lg">
+<span class="material-symbols-outlined text-[20px]">filter_list</span>
+                        Apply Filters
+                    </button>
+</div>
+</div>
+</section>
+<!-- Speakers Grid -->
+<section class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Speaker Card 1 -->
+<article class="group bg-surface-container-lowest rounded-[1.5rem] overflow-hidden transition-all duration-500 hover:shadow-2xl hover:shadow-primary/5 flex flex-col h-full">
+<div class="aspect-[4/3] overflow-hidden relative">
+<img alt="Dr. Elena Vance" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="professional portrait of a confident middle-aged scientist woman with glasses in a modern laboratory setting with soft bokeh background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjzjfsO5SWFHDx1EpI0enVHsiHOWat9U_S8mUh4uNQMD57G1gKuvaTHdnHpy3RYyp-gqkIEaalsipBBvzDuBxaDc_Zn3OFK0HmpZN2YWWJsEYh9yx6s7RX0AbIuTThXL2peWajTCirabfYldFvKKpeIf328gS_TCOzQ53ptd8UFABy54o_qQw4Ni_I0a7lu-_uXSXVPBdxYm1-Eltd7S-01lhIBybRRrcoSSKxz6NY_vwkbzgStDd_whgvUsjairmhaZCzdeVW-_pk"/>
+<div class="absolute top-4 left-4">
+<span class="bg-secondary text-white px-3 py-1 rounded-full font-label text-[10px] font-bold uppercase tracking-wider">Keynote</span>
+</div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="mb-4">
+<h3 class="font-headline font-bold text-2xl text-primary leading-tight mb-1">Dr. Elena Vance</h3>
+<p class="text-secondary font-medium text-sm">Professor of Neurogenetics</p>
+</div>
+<div class="space-y-3 mb-6 flex-grow">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-on-primary-container text-[18px]">account_balance</span>
+<span class="text-on-surface-variant text-sm font-body leading-tight">Oxford University, Department of Experimental Psychology</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-on-primary-container text-[18px]">public</span>
+<span class="text-on-surface-variant text-sm font-body">United Kingdom</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-on-primary-container text-[18px]">psychology</span>
+<span class="text-on-surface-variant text-sm font-body">Cognitive Mapping &amp; Neural Networks</span>
+</div>
+</div>
+<div class="pt-6 border-t border-surface-variant/30">
+<p class="text-on-surface-variant text-sm line-clamp-2 mb-6 italic">"Pioneering research into the synaptic plasticity of the prefrontal cortex during decision-making processes in high-stress environments..."</p>
+<button class="w-full py-3.5 rounded-xl border border-outline-variant text-primary font-label text-sm font-bold transition-all hover:bg-primary-container hover:text-white hover:border-primary-container">View Profile</button>
+</div>
+</div>
+</article>
+<!-- Speaker Card 2 -->
+<article class="group bg-surface-container-lowest rounded-[1.5rem] overflow-hidden transition-all duration-500 hover:shadow-2xl hover:shadow-primary/5 flex flex-col h-full">
+<div class="aspect-[4/3] overflow-hidden relative">
+<img alt="Dr. Marcus Thorne" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="portrait of a male researcher in his late 40s wearing a charcoal blazer, standing in front of an architectural library background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIS4Vq9Uj7PnDVz2l--dWwFBRyFSMcceYzRjvK1rqzqjtv7PCa2OFa-CMku_gbtuvZkdsaoZe63PNw5Y2_MFwM3_hAoMiF7G8-EbTut3gZ-j6pcucpMRJZBjY6qn1YxuykSCFqrjeOzA3TRpcE91B8bsQ3XU9aVRu13DalyC_fnjeRaPM2Dw3nibxO2q4lNSrbhe9Pa9EMGKXUyxCWWNka_yuXKjRFWHbeKToVI0utp76lo_9aOATthQchhyZhyrtF4v7X6X_9NJWX"/>
+<div class="absolute top-4 left-4">
+<span class="bg-tertiary-fixed-dim text-on-tertiary-fixed font-label text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Invited Speaker</span>
+</div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="mb-4">
+<h3 class="font-headline font-bold text-2xl text-primary leading-tight mb-1">Dr. Marcus Thorne</h3>
+<p class="text-secondary font-medium text-sm">Lead Researcher in Quantum Ethics</p>
+</div>
+<div class="space-y-3 mb-6 flex-grow">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-on-primary-container text-[18px]">account_balance</span>
+<span class="text-on-surface-variant text-sm font-body leading-tight">MIT, Media Lab</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-on-primary-container text-[18px]">public</span>
+<span class="text-on-surface-variant text-sm font-body">United States</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-on-primary-container text-[18px]">science</span>
+<span class="text-on-surface-variant text-sm font-body">Algorithmic Accountability</span>
+</div>
+</div>
+<div class="pt-6 border-t border-surface-variant/30">
+<p class="text-on-surface-variant text-sm line-clamp-2 mb-6 italic">"Investigating the socio-political implications of quantum supremacy and the emergence of non-deterministic computing frameworks..."</p>
+<button class="w-full py-3.5 rounded-xl border border-outline-variant text-primary font-label text-sm font-bold transition-all hover:bg-primary-container hover:text-white hover:border-primary-container">View Profile</button>
+</div>
+</div>
+</article>
+<!-- Speaker Card 3 -->
+<article class="group bg-surface-container-lowest rounded-[1.5rem] overflow-hidden transition-all duration-500 hover:shadow-2xl hover:shadow-primary/5 flex flex-col h-full">
+<div class="aspect-[4/3] overflow-hidden relative">
+<img alt="Prof. Ananya Rao" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="portrait of a smiling woman scientist in a bright minimalist office with plants, natural daylight, soft professional lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCC1T43eIs4_1OW0eAT6QXYsGH_N2D22gmWdEjzI1kRr9ivZNbddZ1fSIEfSJFfYEg6xz6o2X2U-LipR7hZrFLWGN1HbY_gIn7FninfT0llplqyfsDaejm2eLA68Ym3ERgfXaaGOw3w178CWE4AdkoGGBypIRbUTcOM3NK7iK33s_4SAvxh6sA9feO2UKAgvX32IkSXTlmWpzuyCbdUf2RLr6MHtzHi7OMRK6tITaf4LTprkz5dXgWA94aiP5a6ONqgpclh5k0INA-k"/>
+<div class="absolute top-4 left-4">
+<span class="bg-secondary text-white px-3 py-1 rounded-full font-label text-[10px] font-bold uppercase tracking-wider">Keynote</span>
+</div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="mb-4">
+<h3 class="font-headline font-bold text-2xl text-primary leading-tight mb-1">Prof. Ananya Rao</h3>
+<p class="text-secondary font-medium text-sm">Director of Bio-Ethics</p>
+</div>
+<div class="space-y-3 mb-6 flex-grow">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-on-primary-container text-[18px]">account_balance</span>
+<span class="text-on-surface-variant text-sm font-body leading-tight">National University of Singapore</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-on-primary-container text-[18px]">public</span>
+<span class="text-on-surface-variant text-sm font-body">Singapore</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-on-primary-container text-[18px]">eco</span>
+<span class="text-on-surface-variant text-sm font-body">Sustainable Biotechnology</span>
+</div>
+</div>
+<div class="pt-6 border-t border-surface-variant/30">
+<p class="text-on-surface-variant text-sm line-clamp-2 mb-6 italic">"Redefining the ethical boundaries of CRISPR technologies in conservation biology and the restoration of extinct ecosystems..."</p>
+<button class="w-full py-3.5 rounded-xl border border-outline-variant text-primary font-label text-sm font-bold transition-all hover:bg-primary-container hover:text-white hover:border-primary-container">View Profile</button>
+</div>
+</div>
+</article>
+</div>
+<!-- Pagination-style Footer -->
+<div class="mt-16 flex justify-center items-center gap-4">
+<button class="p-2 rounded-full hover:bg-surface-container-high transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<div class="flex gap-2">
+<button class="w-10 h-10 rounded-full bg-primary text-white font-label text-sm flex items-center justify-center">1</button>
+<button class="w-10 h-10 rounded-full hover:bg-surface-container-high font-label text-sm flex items-center justify-center">2</button>
+<button class="w-10 h-10 rounded-full hover:bg-surface-container-high font-label text-sm flex items-center justify-center">3</button>
+</div>
+<button class="p-2 rounded-full hover:bg-surface-container-high transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-blue-950 dark:bg-slate-950 w-full mt-20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto px-8 py-16">
+<div class="md:col-span-1">
+<div class="font-['Manrope'] font-extrabold text-xl text-yellow-500 mb-6">ISCP 2024</div>
+<p class="text-slate-400 font-['Inter'] text-xs uppercase tracking-widest leading-loose">
+                    International Scientific Conference Portal. Advancing global research and cross-disciplinary dialogue.
+                </p>
+</div>
+<div>
+<h4 class="text-white font-['Inter'] text-xs uppercase tracking-widest mb-6 font-bold">Navigation</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-400 hover:text-white font-['Inter'] text-xs uppercase tracking-widest transition-all underline-offset-4 hover:underline" href="#">Contact Us</a></li>
+<li><a class="text-slate-400 hover:text-white font-['Inter'] text-xs uppercase tracking-widest transition-all underline-offset-4 hover:underline" href="#">Social Media</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-['Inter'] text-xs uppercase tracking-widest mb-6 font-bold">Information</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-400 hover:text-white font-['Inter'] text-xs uppercase tracking-widest transition-all underline-offset-4 hover:underline" href="#">Location</a></li>
+<li><a class="text-slate-400 hover:text-white font-['Inter'] text-xs uppercase tracking-widest transition-all underline-offset-4 hover:underline" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-['Inter'] text-xs uppercase tracking-widest mb-6 font-bold">Resources</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-400 hover:text-white font-['Inter'] text-xs uppercase tracking-widest transition-all underline-offset-4 hover:underline" href="#">Quick Links</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-500 font-['Inter'] text-[10px] uppercase tracking-widest">
+                © 2024 International Scientific Conference Portal. All rights reserved.
+            </p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-slate-500 cursor-pointer hover:text-white transition-colors">language</span>
+<span class="material-symbols-outlined text-slate-500 cursor-pointer hover:text-white transition-colors">share</span>
+</div>
+</div>
+</footer>
+</body></html>

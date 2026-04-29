@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Work+Sans:wght@300;400;500;600&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#271900",
+                    "inverse-surface": "#2e3132",
+                    "on-tertiary-fixed-variant": "#5f4100",
+                    "inverse-primary": "#b2c8ed",
+                    "on-surface": "#191c1d",
+                    "tertiary-fixed": "#ffdeaa",
+                    "surface-bright": "#f8f9fa",
+                    "on-primary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "primary-container": "#0f2744",
+                    "on-error": "#ffffff",
+                    "primary": "#001229",
+                    "secondary": "#006a6a",
+                    "primary-fixed": "#d4e3ff",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed-dim": "#b2c8ed",
+                    "secondary-fixed": "#94f2f2",
+                    "on-primary-fixed-variant": "#324866",
+                    "on-primary-container": "#798fb1",
+                    "tertiary-container": "#352300",
+                    "inverse-on-surface": "#f0f1f2",
+                    "surface-variant": "#e1e3e4",
+                    "on-tertiary-container": "#b68523",
+                    "on-primary-fixed": "#021c39",
+                    "secondary-fixed-dim": "#78d6d5",
+                    "surface-tint": "#4a5f7f",
+                    "surface-container-high": "#e7e8e9",
+                    "on-background": "#191c1d",
+                    "on-secondary-fixed": "#002020",
+                    "on-secondary-fixed-variant": "#004f50",
+                    "on-secondary": "#ffffff",
+                    "tertiary": "#1b1000",
+                    "tertiary-fixed-dim": "#f5bd58",
+                    "surface-container": "#edeeef",
+                    "surface-dim": "#d9dadb",
+                    "surface-container-low": "#f3f4f5",
+                    "background": "#f8f9fa",
+                    "surface-container-highest": "#e1e3e4",
+                    "error": "#ba1a1a",
+                    "outline": "#74777e",
+                    "surface": "#f8f9fa",
+                    "on-tertiary": "#ffffff",
+                    "outline-variant": "#c4c6ce",
+                    "on-surface-variant": "#44474d",
+                    "error-container": "#ffdad6",
+                    "on-secondary-container": "#007070",
+                    "secondary-container": "#94f2f2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Work Sans"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Work Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+<div class="font-['Manrope'] font-bold text-2xl tracking-tighter text-blue-950">
+                ISCP 2024
+            </div>
+<div class="hidden md:flex items-center gap-8 font-['Work_Sans'] font-medium text-sm tracking-tight text-slate-600">
+<a class="hover:text-blue-800 transition-all duration-300 ease-in-out" href="#">Home</a>
+<a class="hover:text-blue-800 transition-all duration-300 ease-in-out" href="#">Speakers</a>
+<a class="text-blue-900 border-b-2 border-blue-900 pb-1" href="#">Agenda</a>
+<a class="hover:text-blue-800 transition-all duration-300 ease-in-out" href="#">Committee</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center gap-2 text-slate-600 hover:opacity-80 transition-all">
+<span class="material-symbols-outlined" data-icon="login">login</span>
+</button>
+<button class="bg-primary-container text-white px-6 py-2 rounded-xl font-medium text-sm transition-all duration-300 hover:opacity-90 active:scale-95">
+                    Register
+                </button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-20 max-w-7xl mx-auto px-8">
+<!-- Hero Header -->
+<header class="mb-16">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<span class="font-label text-xs uppercase tracking-widest text-secondary font-semibold mb-2 block">Event Timeline</span>
+<h1 class="font-headline font-extrabold text-5xl tracking-tighter text-primary">Conference Schedule</h1>
+</div>
+<div class="flex flex-wrap gap-3">
+<button class="px-6 py-2 bg-primary-container text-white rounded-full font-label text-sm font-medium">Day 1</button>
+<button class="px-6 py-2 bg-surface-container-high text-on-surface-variant rounded-full font-label text-sm font-medium hover:bg-surface-container-highest transition-colors">Day 2</button>
+<button class="px-6 py-2 bg-surface-container-high text-on-surface-variant rounded-full font-label text-sm font-medium hover:bg-surface-container-highest transition-colors">Day 3</button>
+</div>
+</div>
+</header>
+<!-- Filters & Tracks Bento -->
+<div class="grid grid-cols-1 lg:grid-cols-4 gap-8 mb-12">
+<aside class="lg:col-span-1 space-y-8">
+<div class="bg-surface-container-low p-6 rounded-xl">
+<h3 class="font-headline font-bold text-lg text-primary mb-4">Focus Tracks</h3>
+<div class="space-y-3">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input checked="" class="w-4 h-4 rounded border-outline-variant text-primary focus:ring-primary-container" type="checkbox"/>
+<span class="font-body text-sm text-on-surface-variant group-hover:text-primary transition-colors">Quantum Computing</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input checked="" class="w-4 h-4 rounded border-outline-variant text-primary focus:ring-primary-container" type="checkbox"/>
+<span class="font-body text-sm text-on-surface-variant group-hover:text-primary transition-colors">Biotech Ethics</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-4 h-4 rounded border-outline-variant text-primary focus:ring-primary-container" type="checkbox"/>
+<span class="font-body text-sm text-on-surface-variant group-hover:text-primary transition-colors">Sustainable Energy</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-4 h-4 rounded border-outline-variant text-primary focus:ring-primary-container" type="checkbox"/>
+<span class="font-body text-sm text-on-surface-variant group-hover:text-primary transition-colors">Neural Networks</span>
+</label>
+</div>
+</div>
+<div class="relative overflow-hidden h-48 rounded-xl bg-primary-container p-6 flex flex-col justify-end">
+<div class="absolute inset-0 opacity-20 pointer-events-none">
+<div class="w-full h-full" data-alt="abstract tech circuit pattern with glowing light nodes on deep navy background representing data flow" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBW06yG1xHLvDdd_x7gQ0XU2oKouXgBXYGO8u0M7b9T9pj6ueSAhSP-8zqo2QI_zSBu4jTk0mlbpmwMaIftoOh0I6mnj4kr0tKawsNEtGaAghCgQNB1ZxKGm0XJEQnozEhXbSv2fM6TCslPfYn-QrZ5zEUKMYhGLd-USxuTHcO1h1j3LxYHjz9DoE7DbNaHEbFln2JggijjMi8OWKGggPWnytEEDdnQDr7vxmevRNGO7dRJMmr1g9DPhUD35qoQz_kPpy9H5BNDODvs'); background-size: cover;"></div>
+</div>
+<p class="font-headline font-bold text-white text-lg relative z-10">Download Full Program (PDF)</p>
+<button class="mt-4 flex items-center gap-2 text-tertiary-fixed-dim font-label text-sm font-semibold hover:underline">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+                        Get the Guide
+                    </button>
+</div>
+</aside>
+<!-- Agenda Timeline -->
+<section class="lg:col-span-3">
+<div class="space-y-6">
+<!-- Morning Block -->
+<div class="flex items-center gap-4 mb-4">
+<h2 class="font-headline font-bold text-xl text-primary">Morning Sessions</h2>
+<div class="h-px flex-grow bg-surface-container-highest"></div>
+</div>
+<!-- Session Card 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl transition-all hover:shadow-md group flex flex-col md:flex-row gap-6 items-start">
+<div class="md:w-32 flex-shrink-0">
+<span class="font-label font-bold text-primary block">09:00 AM</span>
+<span class="font-label text-xs text-on-surface-variant uppercase tracking-wider">60 Mins</span>
+</div>
+<div class="flex-grow">
+<div class="flex flex-wrap gap-2 mb-3">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-0.5 rounded-full text-xs font-label font-medium">Keynote</span>
+<span class="bg-surface-container text-on-surface-variant px-3 py-0.5 rounded-full text-xs font-label font-medium">Main Auditorium</span>
+</div>
+<h3 class="font-headline font-bold text-2xl text-primary mb-2 group-hover:text-secondary transition-colors">The Future of Scientific Collaboration</h3>
+<p class="font-body text-on-surface-variant text-sm mb-4 leading-relaxed max-w-2xl">A deep dive into how distributed networks are accelerating research cycles across continental boundaries.</p>
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="professional portrait of a middle-aged male scientist with glasses and a friendly expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPhcGemlPId7h0PEXDbPiQ6jwBGtYftuQ1OgIYzPkRSeefuESbQi96_wNNJ32iwKEMCgvvsmnqqLbgGjvVj3oftEJpY9N3J8jS9WLiVBYMBamyktwgMnTN0y0d3XuiJWI4SihI9AfZabjodlPA_GyX_3Hwmbu09Y_yXnY2iHNhuUjQI1VCqX319PpGI7VI54i3SLp6AnaY9mIsIvz5Kahs01er4poL41GO1GJi8f0eboz0pJLVgAxS5PWUmPN4yS2M_UhoHDXYlXFN"/>
+</div>
+<span class="font-body text-sm font-medium text-primary">Dr. Robert Chen</span>
+<span class="text-outline-variant mx-1">•</span>
+<span class="font-body text-sm text-on-surface-variant">MIT Research Labs</span>
+</div>
+</div>
+</div>
+<!-- Session Card 2: Current Session Highlight -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border-2 border-tertiary-fixed-dim shadow-xl group flex flex-col md:flex-row gap-6 items-start relative">
+<div class="absolute -top-3 right-6 bg-tertiary-fixed-dim text-on-tertiary-fixed px-4 py-1 rounded-full text-xs font-label font-bold uppercase tracking-widest">
+                            Happening Now
+                        </div>
+<div class="md:w-32 flex-shrink-0">
+<span class="font-label font-bold text-primary block">10:30 AM</span>
+<span class="font-label text-xs text-on-surface-variant uppercase tracking-wider">90 Mins</span>
+</div>
+<div class="flex-grow">
+<div class="flex flex-wrap gap-2 mb-3">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant px-3 py-0.5 rounded-full text-xs font-label font-medium">Panel Discussion</span>
+<span class="bg-surface-container text-on-surface-variant px-3 py-0.5 rounded-full text-xs font-label font-medium">Hall B</span>
+</div>
+<h3 class="font-headline font-bold text-2xl text-primary mb-2">Ethics in Autonomous Discovery Systems</h3>
+<p class="font-body text-on-surface-variant text-sm mb-4 leading-relaxed max-w-2xl">A roundtable debate on the governance of AI-driven laboratories and the legal implications of algorithmic discovery.</p>
+<div class="flex flex-wrap items-center gap-4">
+<div class="flex -space-x-3 overflow-hidden">
+<img class="inline-block h-8 w-8 rounded-full ring-2 ring-white" data-alt="close-up portrait of a woman researcher smiling professionally" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqZwCa5AGnJ6K8FNXL008E2udM2cOVKQ4owm97CK54soVhO5cyIHm7d844FHQFp1Zdu7-nA6g39KWkvxA_okqYj73oXdfGx0YRo132yToLczAWTbNEz6XSA4WAlhE0yCR4OdcRUM4nzMznQcaSukqECCauCpsAl4cOiNygWAajHxpxP2O8ImRNp5SWg7tklKcdDbVDvauVJlAmY-sfRFZ6mG7KVH-qZVcX1WxHSIFq25HWZ9_IDE7YTJFrY1e_gL2_uDsj8UGWcEoT"/>
+<img class="inline-block h-8 w-8 rounded-full ring-2 ring-white" data-alt="professional portrait of a man in business casual attire" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA19L-tutgQ3B7uIr3kuz0h0qGyZgbMtjkmaNYzSfCzwj5VA2IF4PSs7AHtg_sQwa-Q4MvVg08coMvPCdFotlgHPU_Xi-jxRT4jYTcKycYopIIetXRzKrm60k_ySn2br4yirfZKO8C33p3oPuaLWYRwwmk2OSMGtJ19ZpV3v0nTP1Jorl2HwPEhdOf0wYVXzQBALoucEnVF_-TxXmST45Qld6YDFzIoBLJ4a81eiyQIsewU-W5FLNnsHRI3eNqdcAStihQUC8VtRE2n"/>
+<img class="inline-block h-8 w-8 rounded-full ring-2 ring-white" data-alt="candid portrait of a young woman academic looking thoughtful" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKITIHuxi1ibtPNmO4jDeXxvfSfZ1J19tHU9g9zO0ZadV6Uyi1bFr0CcWpvh601sn8vLYNDQfv6AydEGGnQsnpjL0CbO578c-CfLBci6PYA2wSVHetz2CU7P03QEMIyGeBDXxw4scWZB3xkxzT0WUKgNGwA2CR5qGXSOUQ3c9bffeDI3dOtnlS7yM7vtKzsU875tzZEGvx7Ex6GMAXrxBYEbJUjDkCDPQV5caCjayAYl1uRc4SVwN2pdDRMY2__x9eaJTtwed_t-PU"/>
+</div>
+<span class="font-body text-sm font-medium text-primary">Multiple Speakers</span>
+</div>
+</div>
+</div>
+<!-- Midday Block -->
+<div class="flex items-center gap-4 mt-12 mb-4">
+<h2 class="font-headline font-bold text-xl text-primary">Afternoon Sessions</h2>
+<div class="h-px flex-grow bg-surface-container-highest"></div>
+</div>
+<!-- Session Card 3 -->
+<div class="bg-surface-container-low/50 p-6 rounded-xl flex flex-col md:flex-row gap-6 items-start opacity-75 grayscale hover:grayscale-0 hover:opacity-100 transition-all cursor-not-allowed">
+<div class="md:w-32 flex-shrink-0">
+<span class="font-label font-bold text-primary block">12:30 PM</span>
+<span class="font-label text-xs text-on-surface-variant uppercase tracking-wider">60 Mins</span>
+</div>
+<div class="flex-grow">
+<div class="flex flex-wrap gap-2 mb-3">
+<span class="bg-surface-container text-on-surface-variant px-3 py-0.5 rounded-full text-xs font-label font-medium">Catering</span>
+<span class="bg-surface-container text-on-surface-variant px-3 py-0.5 rounded-full text-xs font-label font-medium">Garden Plaza</span>
+</div>
+<h3 class="font-headline font-bold text-2xl text-primary mb-2">Networking Lunch &amp; Poster Session</h3>
+<p class="font-body text-on-surface-variant text-sm">Informal gathering for peers to discuss morning proceedings.</p>
+</div>
+</div>
+<!-- Session Card 4 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl transition-all hover:shadow-md group flex flex-col md:flex-row gap-6 items-start">
+<div class="md:w-32 flex-shrink-0">
+<span class="font-label font-bold text-primary block">02:00 PM</span>
+<span class="font-label text-xs text-on-surface-variant uppercase tracking-wider">45 Mins</span>
+</div>
+<div class="flex-grow">
+<div class="flex flex-wrap gap-2 mb-3">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-0.5 rounded-full text-xs font-label font-medium">Track A</span>
+<span class="bg-surface-container text-on-surface-variant px-3 py-0.5 rounded-full text-xs font-label font-medium">Room A-4</span>
+</div>
+<h3 class="font-headline font-bold text-2xl text-primary mb-2 group-hover:text-secondary transition-colors">Quantum Supremacy in Materials Science</h3>
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="professional portrait of a woman in laboratory environment with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKeM5otGqEYeG4CY_e-wdrO9dLV-3dpbS18mAAlGkDGzTv5mEQlKpuQuB2J5bI4R2cRZtmidRjILxsXnyMVMUHKmSqS-9-oDM9qirzye3o8y5FLkEumyXAg_05i9uIo3hqMfAkr9ULNxk3atHemkUzO81hyOr4UlQQCyIHbo2frEjnpdaIvqIHuz5-XoX2G3pcGD1t4oEKjDfEH4HKrXdnsbLAPnEz76x8u3wQk-ZvD8QyggnuMWn2sN4s8hg1lJGc_VyX3SN8Eqzr"/>
+</div>
+<span class="font-body text-sm font-medium text-primary">Dr. Elena Volkov</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-blue-950 w-full mt-20 text-white">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto px-8 py-16">
+<div class="space-y-4">
+<div class="font-['Manrope'] font-extrabold text-xl text-yellow-500">ISCP 2024</div>
+<p class="font-['Inter'] text-xs uppercase tracking-widest text-slate-400">Advancing Global Science</p>
+</div>
+<div>
+<h4 class="font-headline font-bold text-sm mb-6 text-slate-300">Resources</h4>
+<ul class="font-['Inter'] text-xs uppercase tracking-widest space-y-4 text-slate-400">
+<li><a class="hover:text-white underline-offset-4 transition-all" href="#">Quick Links</a></li>
+<li><a class="hover:text-white underline-offset-4 transition-all" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline font-bold text-sm mb-6 text-slate-300">Venue</h4>
+<ul class="font-['Inter'] text-xs uppercase tracking-widest space-y-4 text-slate-400">
+<li><a class="hover:text-white underline-offset-4 transition-all" href="#">Location</a></li>
+<li><a class="hover:text-white underline-offset-4 transition-all" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div class="flex flex-col justify-between">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-white" data-icon="share">share</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-white" data-icon="mail">mail</span>
+</div>
+<div class="font-['Inter'] text-[10px] text-slate-500 mt-8">
+                    © 2024 International Scientific Conference Portal. All rights reserved.
+                </div>
+</div>
+</div>
+</footer>
+</body></html>

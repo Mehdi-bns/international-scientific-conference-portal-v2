@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Submissions - ISCP 2024</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Work+Sans:wght@400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-container": "#352300",
+                      "surface-container-high": "#e7e8e9",
+                      "surface-bright": "#f8f9fa",
+                      "primary-fixed-dim": "#b2c8ed",
+                      "on-tertiary-container": "#b68523",
+                      "error": "#ba1a1a",
+                      "outline-variant": "#c4c6ce",
+                      "outline": "#74777e",
+                      "surface-container-highest": "#e1e3e4",
+                      "secondary-fixed-dim": "#78d6d5",
+                      "on-secondary-fixed-variant": "#004f50",
+                      "secondary-fixed": "#94f2f2",
+                      "surface-tint": "#4a5f7f",
+                      "on-surface-variant": "#44474d",
+                      "on-surface": "#191c1d",
+                      "on-tertiary-fixed-variant": "#5f4100",
+                      "tertiary-fixed-dim": "#f5bd58",
+                      "inverse-surface": "#2e3132",
+                      "inverse-on-surface": "#f0f1f2",
+                      "tertiary-fixed": "#ffdeaa",
+                      "background": "#f8f9fa",
+                      "surface-container": "#edeeef",
+                      "on-tertiary": "#ffffff",
+                      "surface": "#f8f9fa",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "primary-fixed": "#d4e3ff",
+                      "inverse-primary": "#b2c8ed",
+                      "surface-container-low": "#f3f4f5",
+                      "secondary": "#006a6a",
+                      "tertiary": "#1b1000",
+                      "on-secondary": "#ffffff",
+                      "on-primary-fixed-variant": "#324866",
+                      "secondary-container": "#94f2f2",
+                      "primary-container": "#0f2744",
+                      "surface-variant": "#e1e3e4",
+                      "on-secondary-container": "#007070",
+                      "error-container": "#ffdad6",
+                      "on-background": "#191c1d",
+                      "surface-dim": "#d9dadb",
+                      "on-error": "#ffffff",
+                      "primary": "#001229",
+                      "on-tertiary-fixed": "#271900",
+                      "on-primary-container": "#798fb1",
+                      "on-secondary-fixed": "#002020",
+                      "on-primary-fixed": "#021c39",
+                      "on-error-container": "#93000a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Manrope"],
+                      "body": ["Work Sans"],
+                      "label": ["Inter"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        body { font-family: 'Work Sans', sans-serif; }
+        .glass-header { backdrop-filter: blur(20px); }
+        /* Soft Shadow based on Design System */
+        .ambient-shadow { box-shadow: 0px 12px 32px rgba(15, 39, 68, 0.06); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-md shadow-sm">
+<nav class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+<div class="flex items-center gap-12">
+<span class="font-['Manrope'] font-bold text-2xl tracking-tighter text-blue-950">ISCP 2024</span>
+<div class="hidden md:flex gap-8 font-['Work_Sans'] font-medium text-sm tracking-tight">
+<a class="text-slate-600 hover:text-blue-800 transition-all duration-300" href="#">Home</a>
+<a class="text-slate-600 hover:text-blue-800 transition-all duration-300" href="#">Speakers</a>
+<a class="text-slate-600 hover:text-blue-800 transition-all duration-300" href="#">Agenda</a>
+<a class="text-slate-600 hover:text-blue-800 transition-all duration-300" href="#">Committee</a>
+<a class="text-blue-900 border-b-2 border-blue-900 pb-1" href="#">Submissions</a>
+<a class="text-slate-600 hover:text-blue-800 transition-all duration-300" href="#">Registration</a>
+<a class="text-slate-600 hover:text-blue-800 transition-all duration-300" href="#">Certificates</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="bg-primary-container text-white px-6 py-2.5 rounded-xl font-['Work_Sans'] font-medium text-sm transition-all duration-300 hover:opacity-80 active:scale-95">Submit</button>
+<div class="flex items-center gap-2 text-primary-container">
+<span class="material-symbols-outlined" data-icon="person_add">person_add</span>
+<span class="material-symbols-outlined" data-icon="login">login</span>
+</div>
+</div>
+</nav>
+</header>
+<main class="pt-32 pb-20 px-8 max-w-7xl mx-auto min-h-screen">
+<!-- Hero / Page Title Section -->
+<div class="mb-16">
+<h1 class="font-headline font-extrabold text-5xl text-primary tracking-tight mb-4">My Submissions</h1>
+<p class="font-body text-on-surface-variant max-w-2xl text-lg leading-relaxed">
+                Track the real-time status of your academic contributions. Manage your drafts, view peer review feedback, and complete your registration steps.
+            </p>
+</div>
+<!-- Dashboard Stat Grid (Bento Style) -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-12">
+<div class="md:col-span-1 bg-surface-container-lowest p-8 rounded-xl ambient-shadow">
+<div class="flex flex-col gap-2">
+<span class="font-label text-xs uppercase tracking-widest text-on-surface-variant">Total Submissions</span>
+<span class="font-headline font-bold text-4xl text-primary">04</span>
+</div>
+</div>
+<div class="md:col-span-1 bg-surface-container-lowest p-8 rounded-xl ambient-shadow">
+<div class="flex flex-col gap-2">
+<span class="font-label text-xs uppercase tracking-widest text-on-surface-variant">Accepted</span>
+<span class="font-headline font-bold text-4xl text-secondary">02</span>
+</div>
+</div>
+<div class="md:col-span-1 bg-surface-container-lowest p-8 rounded-xl ambient-shadow">
+<div class="flex flex-col gap-2">
+<span class="font-label text-xs uppercase tracking-widest text-on-surface-variant">Under Review</span>
+<span class="font-headline font-bold text-4xl text-tertiary-fixed-dim">01</span>
+</div>
+</div>
+<div class="md:col-span-1 bg-primary-container p-8 rounded-xl ambient-shadow flex items-center justify-between group cursor-pointer">
+<div class="flex flex-col gap-2 text-white">
+<span class="font-label text-xs uppercase tracking-widest opacity-70">Next Deadline</span>
+<span class="font-headline font-bold text-xl">Oct 15, 2024</span>
+</div>
+<span class="material-symbols-outlined text-tertiary-fixed-dim group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Submission List Canvas -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden">
+<!-- Table Header -->
+<div class="grid grid-cols-12 gap-4 px-8 py-5 border-b border-outline-variant/15 font-label text-xs uppercase tracking-widest text-on-surface-variant font-semibold">
+<div class="col-span-6">Research Paper Title</div>
+<div class="col-span-2 text-center">Status</div>
+<div class="col-span-2 text-center">Date Submitted</div>
+<div class="col-span-2 text-right">Actions</div>
+</div>
+<!-- List Item 1: Accepted -->
+<div class="grid grid-cols-12 gap-4 px-8 py-8 items-center bg-surface-container-lowest hover:bg-surface-container-high/30 transition-colors border-b border-outline-variant/10">
+<div class="col-span-6">
+<div class="flex flex-col gap-1">
+<h3 class="font-headline font-bold text-lg text-primary">Quantum-Assisted Neural Architectures for Large Language Models</h3>
+<div class="flex gap-4 text-sm text-on-surface-variant font-body">
+<span>Track: Artificial Intelligence</span>
+<span class="text-outline-variant">•</span>
+<span>ID: ISCP-2024-042</span>
+</div>
+</div>
+</div>
+<div class="col-span-2 flex justify-center">
+<span class="bg-[#dcfce7] text-[#166534] px-4 py-1.5 rounded-full font-label text-xs font-semibold uppercase tracking-wider">Accepted</span>
+</div>
+<div class="col-span-2 text-center font-body text-sm text-on-surface-variant">
+                    Aug 24, 2024
+                </div>
+<div class="col-span-2 flex justify-end gap-3">
+<button class="w-10 h-10 rounded-lg flex items-center justify-center bg-surface-container-high text-primary hover:bg-primary-container hover:text-white transition-all"><span class="material-symbols-outlined text-lg" data-icon="visibility">visibility</span></button>
+<button class="w-10 h-10 rounded-lg flex items-center justify-center bg-surface-container-high text-primary hover:bg-primary-container hover:text-white transition-all"><span class="material-symbols-outlined text-lg" data-icon="description">description</span></button>
+</div>
+</div>
+<!-- List Item 2: Pending -->
+<div class="grid grid-cols-12 gap-4 px-8 py-8 items-center bg-surface-container-lowest hover:bg-surface-container-high/30 transition-colors border-b border-outline-variant/10">
+<div class="col-span-6">
+<div class="flex flex-col gap-1">
+<h3 class="font-headline font-bold text-lg text-primary">Sustainable Cryptography: Energy Efficiency in Decentralized Networks</h3>
+<div class="flex gap-4 text-sm text-on-surface-variant font-body">
+<span>Track: Cyber Security</span>
+<span class="text-outline-variant">•</span>
+<span>ID: ISCP-2024-058</span>
+</div>
+</div>
+</div>
+<div class="col-span-2 flex justify-center">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant px-4 py-1.5 rounded-full font-label text-xs font-semibold uppercase tracking-wider">Under Review</span>
+</div>
+<div class="col-span-2 text-center font-body text-sm text-on-surface-variant">
+                    Sep 02, 2024
+                </div>
+<div class="col-span-2 flex justify-end gap-3">
+<button class="w-10 h-10 rounded-lg flex items-center justify-center bg-surface-container-high text-primary hover:bg-primary-container hover:text-white transition-all"><span class="material-symbols-outlined text-lg" data-icon="edit">edit</span></button>
+<button class="w-10 h-10 rounded-lg flex items-center justify-center bg-surface-container-high text-primary hover:bg-primary-container hover:text-white transition-all"><span class="material-symbols-outlined text-lg" data-icon="chat_bubble">chat_bubble</span></button>
+</div>
+</div>
+<!-- List Item 3: Draft -->
+<div class="grid grid-cols-12 gap-4 px-8 py-8 items-center bg-surface-container-lowest hover:bg-surface-container-high/30 transition-colors border-b border-outline-variant/10">
+<div class="col-span-6">
+<div class="flex flex-col gap-1">
+<h3 class="font-headline font-bold text-lg text-primary">Human-Robot Interaction Dynamics in Remote Surgical Procedures</h3>
+<div class="flex gap-4 text-sm text-on-surface-variant font-body">
+<span>Track: Robotics</span>
+<span class="text-outline-variant">•</span>
+<span>ID: ISCP-2024-089</span>
+</div>
+</div>
+</div>
+<div class="col-span-2 flex justify-center">
+<span class="bg-surface-container-high text-on-surface-variant px-4 py-1.5 rounded-full font-label text-xs font-semibold uppercase tracking-wider">Draft</span>
+</div>
+<div class="col-span-2 text-center font-body text-sm text-on-surface-variant">
+                    -
+                </div>
+<div class="col-span-2 flex justify-end gap-3">
+<button class="bg-primary-container text-white px-6 py-2 rounded-xl font-label text-xs font-bold uppercase tracking-widest transition-all hover:opacity-90">Finish Submission</button>
+</div>
+</div>
+<!-- List Item 4: Rejected/Revision Needed -->
+<div class="grid grid-cols-12 gap-4 px-8 py-8 items-center bg-surface-container-lowest hover:bg-surface-container-high/30 transition-colors">
+<div class="col-span-6">
+<div class="flex flex-col gap-1">
+<h3 class="font-headline font-bold text-lg text-primary">Analysis of Edge Computing Latency in Smart City Infrastructures</h3>
+<div class="flex gap-4 text-sm text-on-surface-variant font-body">
+<span>Track: IoT &amp; Edge</span>
+<span class="text-outline-variant">•</span>
+<span>ID: ISCP-2024-031</span>
+</div>
+</div>
+</div>
+<div class="col-span-2 flex justify-center">
+<span class="bg-error-container text-on-error-container px-4 py-1.5 rounded-full font-label text-xs font-semibold uppercase tracking-wider">Revision Required</span>
+</div>
+<div class="col-span-2 text-center font-body text-sm text-on-surface-variant">
+                    Aug 15, 2024
+                </div>
+<div class="col-span-2 flex justify-end gap-3">
+<button class="w-10 h-10 rounded-lg flex items-center justify-center bg-surface-container-high text-primary hover:bg-primary-container hover:text-white transition-all"><span class="material-symbols-outlined text-lg" data-icon="history">history</span></button>
+<button class="w-10 h-10 rounded-lg flex items-center justify-center bg-surface-container-high text-primary hover:bg-primary-container hover:text-white transition-all"><span class="material-symbols-outlined text-lg" data-icon="edit">edit</span></button>
+</div>
+</div>
+</div>
+<!-- Support Section -->
+<div class="mt-20 flex flex-col md:flex-row items-center gap-12 bg-white rounded-2xl p-12 ambient-shadow overflow-hidden relative">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-container opacity-5 rounded-full -mr-32 -mt-32"></div>
+<div class="flex-1 z-10">
+<h2 class="font-headline font-bold text-3xl text-primary mb-6">Need assistance with your submission?</h2>
+<p class="font-body text-on-surface-variant text-lg mb-8">Our editorial team is available to help you with the formatting guidelines, submission portal issues, or track-specific queries.</p>
+<div class="flex gap-4">
+<button class="bg-primary-container text-white px-8 py-4 rounded-xl font-headline font-bold transition-all hover:opacity-90">Contact Support</button>
+<button class="border border-outline-variant/30 text-primary px-8 py-4 rounded-xl font-headline font-bold hover:bg-surface-container-low transition-all">Download Author Kit</button>
+</div>
+</div>
+<div class="flex-1 w-full max-w-md h-64 bg-slate-100 rounded-xl overflow-hidden z-10">
+<img class="w-full h-full object-cover" data-alt="Modern minimal office workspace with a clean desk, laptop, and academic journals in a bright sunlit setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlKShREl5f3ITHrzbWKrbqqD3VpFLQ3JwPMZmrF6Oc2Odzvl762z2TgqsFGcnq6ZhpukyOHGkjT6FqewvDJbW-7WwOA2ecO5_N6pwG13I59CfxDX6Hj36IYvVO-GwudAzCB7UcZeXfPHqh02oJXjnJRkFBV1ejV47FQSzhhavhbSR88rmB-qOWTTBQ00RLT4CgzQC8XnvWcTABfX5xBUlIbCT82Z5A1unheJmrdsL3X9ZdpR-dqXH-yoYKGxLu3ozyyuL_liJZVqWb"/>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-blue-950 text-white w-full mt-20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto px-8 py-16">
+<div class="flex flex-col gap-6">
+<span class="font-['Manrope'] font-extrabold text-xl text-yellow-500">ISCP 2024</span>
+<p class="font-['Inter'] text-xs tracking-widest leading-loose text-slate-400">Promoting global scientific excellence through collaborative research and publication.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-['Inter'] text-xs uppercase tracking-widest text-yellow-500">Quick Links</h4>
+<a class="text-slate-400 hover:text-white underline underline-offset-4 font-['Inter'] text-xs uppercase tracking-widest" href="#">Call for Papers</a>
+<a class="text-slate-400 hover:text-white underline underline-offset-4 font-['Inter'] text-xs uppercase tracking-widest" href="#">Submission Guide</a>
+<a class="text-slate-400 hover:text-white underline underline-offset-4 font-['Inter'] text-xs uppercase tracking-widest" href="#">Keynote Speakers</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-['Inter'] text-xs uppercase tracking-widest text-yellow-500">Policy</h4>
+<a class="text-slate-400 hover:text-white underline underline-offset-4 font-['Inter'] text-xs uppercase tracking-widest" href="#">Privacy Policy</a>
+<a class="text-slate-400 hover:text-white underline underline-offset-4 font-['Inter'] text-xs uppercase tracking-widest" href="#">Terms of Use</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-['Inter'] text-xs uppercase tracking-widest text-yellow-500">Connect</h4>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-400 hover:text-white cursor-pointer" data-icon="public">public</span>
+<span class="material-symbols-outlined text-slate-400 hover:text-white cursor-pointer" data-icon="mail">mail</span>
+<span class="material-symbols-outlined text-slate-400 hover:text-white cursor-pointer" data-icon="share">share</span>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-8 border-t border-white/5 flex justify-between items-center text-slate-500 font-['Inter'] text-[10px] uppercase tracking-widest">
+<span>© 2024 International Scientific Conference Portal. All rights reserved.</span>
+<span>Made with precision for the academic community.</span>
+</div>
+</footer>
+</body></html>
