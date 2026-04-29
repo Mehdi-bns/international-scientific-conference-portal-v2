@@ -1,6 +1,6 @@
 # Backend API Contract
 
-Frontend calls use `VITE_API_BASE_URL`, defaulting to `http://localhost:5000/api`.
+Frontend calls use `VITE_API_BASE_URL`, defaulting to `http://localhost:3000/api`.
 
 Common success response: `{ success: true, data: ... }`.
 Common error response: `{ success: false, message, details? }`.
