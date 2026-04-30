@@ -5,35 +5,35 @@ import Button from "../components/ui/Button";
 import Card from "../components/ui/Card";
 
 const submissions = {
-  "ISCP-2024-041": {
-    title: "Quantum-Assisted Neural Architectures for Large Language Models",
+  "ISCP-2026-041": {
+    title: "Explainable AI Assistants for Algerian University Services",
     status: "Accepted",
-    submitted: "Aug 14, 2024",
+    submitted: "Aug 14, 2026",
     summary: "Accepted for presentation with minor editorial polishing requested before proceedings submission.",
   },
-  "ISCP-2024-042": {
-    title: "Sustainable Cryptography: Energy Efficiency in Decentralized Networks",
+  "ISCP-2026-042": {
+    title: "Solar Forecasting for Photovoltaic/Thermal Campus Systems",
     status: "Under Review",
-    submitted: "Sep 02, 2024",
+    submitted: "Sep 02, 2026",
     summary: "Currently with peer reviewers. Preliminary feedback focuses on benchmarking clarity and systems reproducibility.",
   },
-  "ISCP-2024-043": {
-    title: "Human-Robot Interaction Dynamics in Remote Surgical Procedures",
+  "ISCP-2026-043": {
+    title: "Open Data Pipelines for Algerian Research Laboratories",
     status: "Draft",
-    submitted: "Sep 11, 2024",
+    submitted: "Sep 11, 2026",
     summary: "Draft saved in progress. Final abstract and references are still pending before submission.",
   },
-  "ISCP-2024-044": {
-    title: "Analysis of Edge Computing Latency in Smart City Infrastructures",
+  "ISCP-2026-044": {
+    title: "Cybersecurity Readiness for Academic Digital Platforms",
     status: "Revision Requested",
-    submitted: "Apr 12, 2024",
+    submitted: "Apr 12, 2026",
     summary: "Reviewer notes request stronger discussion around latency variance and deployment assumptions.",
   },
 };
 
 export default function SubmissionDetailPage() {
   const { submissionId } = useParams();
-  const submission = submissions[submissionId] ?? submissions["ISCP-2024-041"];
+  const submission = submissions[submissionId] ?? submissions["ISCP-2026-041"];
 
   return (
     <DashboardShell title="Submission Detail">

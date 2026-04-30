@@ -14,8 +14,8 @@ const mockData = {
     { label: "Certificates", value: "Not Ready", detail: "Post-event" },
   ],
   contributions: [
-    { id: "ISCP-2024-041", title: "Quantum-Assisted Neural Architectures for Large Language Models", status: "Accepted" },
-    { id: "ISCP-2024-042", title: "Sustainable Cryptography: Energy Efficiency in Decentralized Networks", status: "Under Review" },
+    { id: "ISCP-2026-041", title: "Explainable AI Assistants for Algerian University Services", status: "Accepted" },
+    { id: "ISCP-2026-042", title: "Solar Forecasting for Photovoltaic/Thermal Campus Systems", status: "Under Review" },
   ],
 };
 
@@ -24,9 +24,9 @@ export default function UserDashboardPage() {
     <DashboardShell title="Dashboard">
       <div className="space-y-6">
         <Card className="overflow-hidden bg-[radial-gradient(circle_at_top_right,rgba(217,164,65,0.12),transparent_30%),linear-gradient(135deg,#102844_0%,#142f52_100%)] p-8 text-white">
-          <h2 className="font-headline text-4xl font-extrabold">Welcome back, Dr. Smith</h2>
+          <h2 className="font-headline text-4xl font-extrabold">Welcome back, Amina Belhadj</h2>
           <p className="mt-3 max-w-2xl text-white/75">
-            Your research on quantum neural networks is currently under peer review. You have 3 pending notifications regarding your conference registration.
+            Your research contribution for ISCP 2026 is active in the portal. You have 3 pending notifications regarding registration, formatting, and final submission steps.
           </p>
         </Card>
 
@@ -42,7 +42,7 @@ export default function UserDashboardPage() {
               <h3 className="font-headline text-xl font-bold">Conference Participation</h3>
               <div className="rounded-2xl bg-[#f7f8f9] p-4">
                 <p className="text-sm text-soft">Registration ID</p>
-                <p className="mt-1 font-headline text-2xl font-extrabold text-primary">ISCP-2024-8921</p>
+                <p className="mt-1 font-headline text-2xl font-extrabold text-primary">ISCP-2026-8921</p>
               </div>
               <div className="rounded-2xl bg-[#f7f8f9] p-4">
                 <p className="text-sm text-soft">Type</p>
@@ -128,7 +128,7 @@ export default function UserDashboardPage() {
               <div>
                 <h3 className="font-headline text-xl font-bold">Ready to present?</h3>
                 <p className="mt-2 max-w-xl text-sm leading-7 text-soft">
-                  Submit your final camera-ready version by October 15th to be included in the proceedings book. Don&apos;t forget to check the formatting guidelines.
+                  Submit your final camera-ready version by October 20th, 2026 to be included in the proceedings book. Don&apos;t forget to check the formatting guidelines.
                 </p>
               </div>
             </Card>

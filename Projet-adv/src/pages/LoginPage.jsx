@@ -5,7 +5,7 @@ import AuthSplitLayout from "../components/layout/AuthSplitLayout";
 import Button from "../components/ui/Button";
 
 const mockData = {
-  email: "dr.smith@university.edu",
+  email: "amina.belhadj@usthb.dz",
   password: "password123",
 };
 
@@ -26,15 +26,15 @@ export default function LoginPage() {
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#ffc85d] text-primary shadow-lg shadow-black/10">
               <Building2 size={20} />
             </div>
-            <div className="font-headline text-[24px] font-extrabold tracking-tight text-white xl:text-[28px]">ISCP 2024</div>
+            <div className="font-headline text-[24px] font-extrabold tracking-tight text-white xl:text-[28px]">ISCP 2026</div>
           </div>
 
           <div className="relative space-y-6">
             <h1 className="max-w-lg font-headline text-[54px] font-extrabold leading-[0.98] tracking-[-0.05em] text-white xl:text-[64px]">
-              Advancing Global <span className="text-[#ffc85d]">Research</span> & Innovation.
+              Advancing Algerian <span className="text-[#ffc85d]">Research</span> & Innovation.
             </h1>
             <p className="max-w-lg text-[16px] leading-8 text-[#95a5c0] xl:text-[18px] xl:leading-9">
-              Access the International Scientific Conference Portal to manage your submissions, review global research, and connect with academic leaders.
+              Access the International Scientific Conference Portal to manage 2026 submissions, review program updates, and connect with Algerian academic leaders.
             </p>
           </div>
 

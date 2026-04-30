@@ -11,20 +11,20 @@ import Select from "../components/ui/Select";
 
 const mockData = {
   plans: [
-    { title: "Standard", price: "$450.00", features: ["Full access", "Workshops", "Poster entry"] },
-    { title: "Student", price: "$250.00", features: ["Full access", "Sessions", "Mentor forum"] },
-    { title: "Corporate", price: "$700.00", features: ["Full access", "Networking", "Priority entry"] },
+    { title: "Standard", price: "35,000 DZD", features: ["Full access", "Workshops", "Poster entry"] },
+    { title: "Student", price: "12,000 DZD", features: ["Full access", "Sessions", "Mentor forum"] },
+    { title: "Corporate", price: "60,000 DZD", features: ["Full access", "Networking", "Priority entry"] },
   ],
 };
 
 export default function RegistrationPage() {
   const [form, setForm] = useState({
-    firstName: "Dr. Jane",
-    lastName: "Doe",
-    email: "jane.doe@uni.edu",
-    affiliation: "University of Advanced Research",
-    country: "United Kingdom",
-    ticket: "Corporate",
+    firstName: "Amina",
+    lastName: "Belhadj",
+    email: "amina.belhadj@usthb.dz",
+    affiliation: "University of Science and Technology Houari Boumediene",
+    country: "Algeria",
+    ticket: "Student",
     agree: true,
   });
 
@@ -38,7 +38,7 @@ export default function RegistrationPage() {
             Join the Global <span className="text-[#d48f00]">Scientific Dialogue.</span>
           </h1>
           <p className="mt-4 text-lg leading-8 text-soft">
-            Complete your registration for the 2024 International Scientific Conference Portal. Secure your place among world-leading researchers and innovators.
+            Complete your registration for the 2026 International Scientific Conference Portal in Algiers. Secure your place among Algerian researchers, professors, and innovators.
           </p>
         </div>
 
@@ -89,7 +89,7 @@ export default function RegistrationPage() {
                     value={form.affiliation}
                     onChange={(event) => setForm((current) => ({ ...current, affiliation: event.target.value }))}
                   />
-                  <Input label="Department" value="Quantum Computing Research" />
+                  <Input label="Department" value="Computer Science" />
                   <Input label="Country" value={form.country} onChange={(event) => setForm((current) => ({ ...current, country: event.target.value }))} />
                 </div>
               </div>

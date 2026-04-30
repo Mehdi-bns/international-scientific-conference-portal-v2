@@ -6,40 +6,10 @@ import SpeakerCard from "../components/conference/SpeakerCard";
 import Button from "../components/ui/Button";
 import Input from "../components/ui/Input";
 import Select from "../components/ui/Select";
+import { algerianSpeakers } from "../data/conferenceData";
 
 const mockData = {
-  speakers: [
-    {
-      id: "elena-vos",
-      name: "Dr. Elena Vance",
-      role: "Professor of Neuroscience",
-      track: "Keynote",
-      country: "USA",
-      tone: "teal",
-      tags: ["Clinical Neuroscience", "Digital Epidemiology", "Ethical AI"],
-      image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=80",
-    },
-    {
-      id: "julian-grant",
-      name: "Dr. Marcus Thorne",
-      role: "Lead Scientist, Bio Labs",
-      track: "Panel",
-      country: "UK",
-      tone: "gold",
-      tags: ["Drug Discovery", "Advanced Therapeutics", "Medical Genomics"],
-      image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=80",
-    },
-    {
-      id: "sarah-chen",
-      name: "Prof. Ananya Rao",
-      role: "Director of Digital Health",
-      track: "Featured",
-      country: "India",
-      tone: "navy",
-      tags: ["Digital Health", "Systems Innovation", "Patient Platforms"],
-      image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=900&q=80",
-    },
-  ],
+  speakers: algerianSpeakers,
 };
 
 export default function SpeakersPage() {
@@ -59,7 +29,7 @@ export default function SpeakersPage() {
             Our Distinguished <span className="text-accent">Speakers</span>
           </h1>
           <p className="mt-4 max-w-xl text-white/72">
-            Engage with globally thought-leading minds shaping the future of interdisciplinary scientific research and innovation.
+            Engage with Algerian professors and researchers shaping the 2026 conversation on AI, energy, data, and secure digital infrastructure.
           </p>
         </section>
 
@@ -75,15 +45,14 @@ export default function SpeakersPage() {
               <option>Keynote</option>
               <option>Panel</option>
               <option>Featured</option>
+              <option>Workshop</option>
             </Select>
             <Select
               value={filters.location}
               onChange={(event) => setFilters((current) => ({ ...current, location: event.target.value }))}
             >
               <option>All Locations</option>
-              <option>USA</option>
-              <option>UK</option>
-              <option>India</option>
+              <option>Algeria</option>
             </Select>
             <Button icon={Search}>Apply Filters</Button>
           </div>

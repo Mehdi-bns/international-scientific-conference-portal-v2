@@ -7,11 +7,11 @@ import Card from "../components/ui/Card";
 
 const mockData = {
   participant: {
-    name: "Dr. Alex Smith",
+    name: "Amina Belhadj",
     role: "Conference Research Fellow",
-    event: "ISCP 2024",
-    dates: "October 10th to 15th, 2024",
-    location: "London, UK",
+    event: "ISCP 2026",
+    dates: "12-14 November 2026",
+    location: "Algiers, Algeria",
   },
 };
 
@@ -25,7 +25,7 @@ export default function CertificatePreviewPage() {
             <div>
               <h2 className="font-headline text-xl font-bold text-emerald-800">Verification Successful</h2>
               <p className="mt-1 text-sm text-emerald-700">
-                Your eligibility for the attendance certificate has been verified for all sessions of ISCP 2024.
+                Your eligibility for the attendance certificate has been verified for all sessions of ISCP 2026.
               </p>
             </div>
           </div>
@@ -76,7 +76,7 @@ export default function CertificatePreviewPage() {
                     <p className="font-label text-sm font-semibold uppercase tracking-[0.2em] text-primary">Certificate of Attendance</p>
                     <h2 className="mt-8 font-headline text-5xl font-extrabold text-primary">{mockData.participant.name}</h2>
                     <p className="mt-6 text-lg leading-8 text-soft">
-                      has successfully attended and participated in the International Scientific Conference Portal 2024,
+                      has successfully attended and participated in the International Scientific Conference Portal 2026,
                       held virtually and onsite from {mockData.participant.dates}.
                     </p>
                     <div className="mt-14 grid gap-8 md:grid-cols-3">

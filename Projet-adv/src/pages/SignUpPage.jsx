@@ -6,8 +6,8 @@ import Button from "../components/ui/Button";
 import Input from "../components/ui/Input";
 
 const mockData = {
-  name: "Dr. Jane Doe",
-  email: "name@institution.edu",
+  name: "Amina Belhadj",
+  email: "amina.belhadj@usthb.dz",
 };
 
 export default function SignUpPage() {
@@ -29,13 +29,13 @@ export default function SignUpPage() {
               <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#ffc85d] text-primary shadow-lg shadow-black/10">
                 <Building2 size={20} />
               </div>
-              <div className="font-headline text-[24px] font-extrabold tracking-tight text-white xl:text-[28px]">ISCP 2024</div>
+              <div className="font-headline text-[24px] font-extrabold tracking-tight text-white xl:text-[28px]">ISCP 2026</div>
             </div>
             <p className="mt-10 font-label text-[12px] font-semibold uppercase tracking-[0.22em] text-[#ffc85d]">Registration Portal</p>
-            <h1 className="mt-5 font-headline text-[58px] font-extrabold tracking-[-0.05em] xl:text-[68px]">ISCP 2024</h1>
+            <h1 className="mt-5 font-headline text-[58px] font-extrabold tracking-[-0.05em] xl:text-[68px]">ISCP 2026</h1>
             <div className="mt-5 h-1 w-24 rounded-full bg-accent" />
             <p className="mt-8 max-w-lg text-[16px] leading-8 text-white/75 xl:text-[18px] xl:leading-9">
-              Join the global vanguard of scientific discovery. Secure your place at the International Scientific Conference Portal.
+              Join Algeria's 2026 scientific conference community. Secure your place at the International Scientific Conference Portal.
             </p>
           </div>
 
@@ -46,7 +46,7 @@ export default function SignUpPage() {
             </p>
           </div>
 
-          <p className="text-xs uppercase tracking-[0.2em] text-white/40">© 2024 International Scientific Conference Portal</p>
+          <p className="text-xs uppercase tracking-[0.2em] text-white/40">(c) 2026 International Scientific Conference Portal</p>
         </div>
       }
     >

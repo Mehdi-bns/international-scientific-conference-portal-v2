@@ -18,7 +18,7 @@ export default function PublicHeader({ ctaLabel = "Register", ctaTo = "/register
         <div className="flex items-center gap-4">
           {showBackButton ? <BackButton /> : null}
           <Link to="/" className="font-headline text-lg font-extrabold text-primary">
-            ISCP2024
+            ISCP2026
           </Link>
         </div>
         <nav className="hidden items-center gap-8 md:flex">

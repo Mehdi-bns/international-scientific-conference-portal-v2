@@ -6,50 +6,13 @@ import PublicHeader from "../components/layout/PublicHeader";
 import Badge from "../components/ui/Badge";
 import Button from "../components/ui/Button";
 import Card from "../components/ui/Card";
+import { agendaSessions, researchThemes } from "../data/conferenceData";
 
 const mockData = {
-  tracks: ["Quantum Computing", "Biotech Ethics", "Sustainable Energy", "Neural Networks"],
+  tracks: researchThemes.map((theme) => theme.title),
   days: ["Day 1", "Day 2", "Day 3"],
-  morning: [
-    {
-      time: "09:00 AM",
-      duration: "60 mins",
-      tag: "Keynote",
-      room: "Main Auditorium",
-      title: "The Future of Scientific Collaboration",
-      text: "A deep dive into how distributed networks are accelerating research cycles across continents.",
-      speaker: "Dr. Robert Chen",
-    },
-    {
-      time: "10:30 AM",
-      duration: "90 mins",
-      tag: "Panel",
-      room: "Hall B",
-      title: "Ethics in Autonomous Discovery Systems",
-      text: "A moderated debate on the governance of AI-driven laboratories and the legal implications of automated science.",
-      speaker: "Multiple Speakers",
-    },
-  ],
-  afternoon: [
-    {
-      time: "12:30 PM",
-      duration: "60 mins",
-      tag: "Break",
-      room: "Garden Plaza",
-      title: "Networking Lunch & Poster Session",
-      text: "Informal peer exchange and poster discovery across the morning tracks.",
-      speaker: "Open floor",
-    },
-    {
-      time: "02:00 PM",
-      duration: "45 mins",
-      tag: "Track A",
-      room: "Room 4",
-      title: "Quantum Supremacy in Materials Science",
-      text: "A focused technical session on computation-heavy experiments and reproducibility pipelines.",
-      speaker: "Dr. Elena Volkov",
-    },
-  ],
+  morning: agendaSessions.slice(0, 2),
+  afternoon: agendaSessions.slice(2),
 };
 
 export default function AgendaPage() {
@@ -61,7 +24,7 @@ export default function AgendaPage() {
       <main className="content-wrap py-10">
         <div className="flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
           <div>
-            <p className="eyebrow">Event Timeline</p>
+            <p className="eyebrow">12-14 November 2026 | Algiers</p>
             <h1 className="mt-3 font-headline text-5xl font-extrabold text-ink">Conference Schedule</h1>
           </div>
           <div className="flex gap-2 rounded-full bg-white p-1 shadow-panel">
@@ -94,7 +57,7 @@ export default function AgendaPage() {
             </Card>
             <Card className="bg-primary p-6 text-white">
               <p className="font-headline text-2xl font-extrabold">Download Full Program (PDF)</p>
-              <p className="mt-3 text-sm text-white/70">Get the agenda</p>
+              <p className="mt-3 text-sm text-white/70">Get the 2026 Algiers agenda</p>
               <Link to="/action/program">
                 <Button variant="soft" className="mt-6 w-full" icon={Download}>
                   Download

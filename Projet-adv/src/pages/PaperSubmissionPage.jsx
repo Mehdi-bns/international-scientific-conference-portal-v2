@@ -10,19 +10,19 @@ import Input from "../components/ui/Input";
 import Select from "../components/ui/Select";
 
 const mockData = {
-  deadline: "October 15, 2024",
-  categories: ["AI & Medicine", "Digital Health", "Clinical Research", "Pharmacology"],
+  deadline: "October 20, 2026",
+  categories: ["Artificial Intelligence", "Renewable Energy", "Data Science", "Cybersecurity"],
 };
 
 export default function PaperSubmissionPage() {
   const navigate = useNavigate();
   const [form, setForm] = useState({
-    title: "Machine Learning Interpretability in Clinical Risk Models",
-    track: "AI & Medicine",
-    category: "Clinical Research",
+    title: "Explainable AI Assistants for Algerian University Services",
+    track: "Artificial Intelligence",
+    category: "Data Science",
     abstract:
       "Present an abstract summary of your research in 300 to 500 words, covering objectives, methods, findings, and conclusions.",
-    authors: [{ name: "Dr. Jane Doe", affiliation: "International Med Lab" }],
+    authors: [{ name: "Amina Belhadj", affiliation: "USTHB" }],
     fileName: "submission_draft.pdf",
   });
 
@@ -33,7 +33,7 @@ export default function PaperSubmissionPage() {
         <div className="max-w-3xl">
           <h1 className="font-headline text-5xl font-extrabold text-primary">Paper Submission</h1>
           <p className="mt-4 text-lg leading-8 text-soft">
-            Submit your scientific contribution to ISCP 2024. Follow the structured format below to ensure a smooth review process.
+            Submit your scientific contribution to ISCP 2026. Follow the structured format below to ensure a smooth review process.
           </p>
         </div>
 
@@ -133,7 +133,7 @@ export default function PaperSubmissionPage() {
 
               <div className="flex items-center justify-between border-t pt-6">
                 <p className="text-sm text-soft">You can save your progress and return to finish the submission later.</p>
-                <Button onClick={() => navigate("/submissions/ISCP-2024-043")}>Submit Manuscript</Button>
+                <Button onClick={() => navigate("/submissions/ISCP-2026-043")}>Submit Manuscript</Button>
               </div>
             </Card>
           </div>

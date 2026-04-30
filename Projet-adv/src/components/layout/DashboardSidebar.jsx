@@ -21,7 +21,7 @@ const items = [
 export default function DashboardSidebar() {
   return (
     <aside className="flex h-full flex-col border-r border-line bg-white px-5 py-6">
-      <div className="mb-8 font-headline text-base font-extrabold text-primary">ISCP 2024</div>
+      <div className="mb-8 font-headline text-base font-extrabold text-primary">ISCP 2026</div>
       <nav className="space-y-1">
         {items.map(({ to, label, icon: Icon }) => (
           <NavLink
@@ -44,8 +44,8 @@ export default function DashboardSidebar() {
             <UserCircle size={18} />
           </div>
           <div>
-            <p className="font-medium text-primary">Dr. Alex Smith</p>
-            <p className="text-xs text-soft">UI/UX Researcher</p>
+            <p className="font-medium text-primary">Amina Belhadj</p>
+            <p className="text-xs text-soft">Doctoral Researcher</p>
           </div>
         </div>
         <div className="space-y-1 text-sm text-soft">

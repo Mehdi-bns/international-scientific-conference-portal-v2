@@ -3,9 +3,9 @@ export default function PublicFooter() {
     <footer className="bg-primary py-12 text-white">
       <div className="content-wrap grid gap-10 md:grid-cols-4">
         <div className="space-y-4">
-          <div className="font-headline text-lg font-extrabold">ISCP 2024</div>
+          <div className="font-headline text-lg font-extrabold">ISCP 2026</div>
           <p className="max-w-xs text-sm text-white/70">
-            International Scientific Conference Portal for collaboration, research showcase, and academic discovery.
+            International Scientific Conference Portal for Algerian research collaboration, technology transfer, and academic discovery.
           </p>
         </div>
         <div className="space-y-3">
@@ -34,9 +34,9 @@ export default function PublicFooter() {
           <h3 className="font-label text-xs font-semibold uppercase tracking-[0.22em] text-white/60">
             Contact
           </h3>
-          <p className="text-sm text-white/80">hello@iscp2024.org</p>
+          <p className="text-sm text-white/80">contact@iscp2026.dz</p>
           <p className="text-sm text-white/80">+213 555 010 203</p>
-          <p className="text-xs text-white/50">© 2024 International Scientific Conference Portal</p>
+          <p className="text-xs text-white/50">(c) 2026 International Scientific Conference Portal</p>
         </div>
       </div>
     </footer>

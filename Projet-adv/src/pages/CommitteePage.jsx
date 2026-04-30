@@ -3,58 +3,58 @@ import PublicHeader from "../components/layout/PublicHeader";
 
 const mockData = {
   organizingLead: {
-    name: "Dr. Alistair Vance",
+    name: "Prof. Habiba Zerkaoui Drias",
     title: "General Chair",
-    role: "Global Institute of Technology",
-    bio: "Directing the strategic vision of ISCP 2024, focusing on bridging the gap between theoretical research and industrial application.",
-    image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=900&q=80",
+    role: "University of Science and Technology Houari Boumediene",
+    bio: "Guiding the 2026 scientific program with a focus on Algerian research capacity, responsible artificial intelligence, and collaboration between universities and applied research centres.",
+    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=80",
   },
   programChair: {
-    name: "Dr. Elena Rodriguez",
+    name: "Dr. Abdelkader Braouna",
     title: "Program Chair",
-    role: "Oxford Advanced Research",
+    role: "University of Souk Ahras",
   },
   supportingChairs: [
-    { title: "Finance Chair", name: "Marcus Thorne", role: "LSE Department of Economics" },
-    { title: "Publication Chair", name: "Dr. Sarah Jenkins", role: "Cambridge University Press" },
-    { title: "Local Arrangement", name: "Hans Mueller", role: "Berlin Science Center" },
-    { title: "Publicity Chair", name: "Dr. Kenji Tanaka", role: "Tokyo Institute of Science" },
+    { title: "Energy Track Chair", name: "Dr. Mohamed El Amine Slimani", role: "USTHB / Renewable Energy Development Centre" },
+    { title: "Local Arrangement", name: "Dr. Samira Haddad", role: "Algiers Conference Coordination Office" },
+    { title: "Publication Chair", name: "Dr. Mourad Belkacem", role: "Scientific Proceedings Committee" },
+    { title: "Publicity Chair", name: "Dr. Lina Saadi", role: "University Research Communication Unit" },
   ],
   scientific: [
     {
-      name: "Prof. Sophia Chen",
-      role: "Senior Reviewer",
-      institution: "Stanford School of Engineering",
+      name: "Dr. Djamel Bektache",
+      role: "Scientific Committee",
+      institution: "University of Souk Ahras",
       image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80",
     },
     {
-      name: "Dr. James Wilson",
-      role: "Technical Committee",
-      institution: "MIT Media Lab",
+      name: "Dr. Abdelkader Braouna",
+      role: "AI Review Lead",
+      institution: "University of Souk Ahras",
       image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80",
     },
     {
-      name: "Prof. Linda Dubois",
-      role: "Subject Expert",
-      institution: "Sorbonne Universite",
+      name: "Dr. Mohamed El Amine Slimani",
+      role: "Energy Review Lead",
+      institution: "USTHB / CDER",
       image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80",
     },
     {
-      name: "Dr. Robert Vance",
-      role: "Ethics Board",
-      institution: "ETH Zurich",
+      name: "Prof. Nadia Ait Amar",
+      role: "Data Science Reviewer",
+      institution: "University of Oran 1 Ahmed Ben Bella",
       image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=80",
     },
     {
-      name: "Dr. Amara Okafor",
-      role: "Innovation Lead",
-      institution: "University of Lagos",
+      name: "Dr. Karim Bouzid",
+      role: "Cybersecurity Reviewer",
+      institution: "Sidi Abdallah Cybersecurity Hub",
       image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=600&q=80",
     },
     {
-      name: "Prof. David Gold",
-      role: "Reviewer",
-      institution: "University of Toronto",
+      name: "Dr. Salima Merabet",
+      role: "Sustainable Systems Reviewer",
+      institution: "University of Constantine 1",
       image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80",
     },
   ],
@@ -86,7 +86,7 @@ export default function CommitteePage() {
               </div>
             </div>
             <p className="max-w-sm justify-self-end text-[17px] leading-9 text-[#4b5563]">
-              Dedicated scholars and industry leaders ensuring the highest standards of scientific integrity and operational excellence.
+              Algerian academics and research leaders ensuring scientific integrity, strong peer review, and a well-run 2026 conference in Algiers.
             </p>
           </div>
         </section>

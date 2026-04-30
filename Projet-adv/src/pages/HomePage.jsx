@@ -5,107 +5,42 @@ import PublicHeader from "../components/layout/PublicHeader";
 import SpeakerCard from "../components/conference/SpeakerCard";
 import Button from "../components/ui/Button";
 import Card from "../components/ui/Card";
+import { algerianSpeakers, conferenceInfo, researchThemes } from "../data/conferenceData";
 
 const mockData = {
   stats: [
-    { label: "Days to Event", value: "124" },
-    { label: "Speakers", value: "450+" },
-    { label: "Countries", value: "82" },
-    { label: "Submissions", value: "1.2k" },
+    { label: "Days to Event", value: "196" },
+    { label: "Speakers", value: "30+" },
+    { label: "Cities", value: "14" },
+    { label: "Submissions", value: "280+" },
   ],
   themes: [
     {
-      title: "AI Ethics",
-      text: "Navigating the moral landscape of generative intelligence and automated decision systems.",
+      title: researchThemes[0].title,
+      text: researchThemes[0].text,
       icon: ShieldCheck,
       tone: "bg-[#cff7f2] text-[#0c6d6b]",
     },
     {
       title: "Renewable Energy",
-      text: "Next-generation energy solutions and smart grid integration for global carbon neutrality.",
+      text: researchThemes[1].text,
       icon: Leaf,
       tone: "bg-[#dde7ff] text-[#324866]",
     },
     {
       title: "Data Science",
-      text: "Advanced analytics and causal inference in high-dimensional biological datasets.",
+      text: researchThemes[2].text,
       icon: Database,
       tone: "bg-[#ffe3b8] text-[#805200]",
     },
     {
       title: "Cybersecurity",
-      text: "Quantum-resistant cryptography and behavioral biometrics in decentralized networks.",
+      text: researchThemes[3].text,
       icon: BookOpenText,
       tone: "bg-[#ffe0dc] text-[#9f3d32]",
     },
   ],
-  speakers: [
-    {
-      id: "elena-vos",
-      name: "Dr. Elena Vos",
-      role: "Oxford University",
-      track: "Keynote",
-      country: "Speaker",
-      tone: "teal",
-      tags: ["Keynote: The Future of Quantum Biological Computing"],
-      image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=80",
-    },
-    {
-      id: "julian-grant",
-      name: "Prof. Julian Grant",
-      role: "ETH Zurich",
-      track: "Panel",
-      country: "Speaker",
-      tone: "gold",
-      tags: ["Keynote: Decarbonizing Global Industry Frameworks"],
-      image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=80",
-    },
-    {
-      id: "sarah-chen",
-      name: "Dr. Sarah Chen",
-      role: "MIT Media Lab",
-      track: "Workshop",
-      country: "Speaker",
-      tone: "navy",
-      tags: ["Keynote: Ethics of Neural-Linked Collaborative Systems"],
-      image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=900&q=80",
-    },
-  ],
-  sessions: [
-    {
-      id: "clinical-ai",
-      title: "The Future of AI in Clinical Decision Support",
-      description: "A focused discussion on predictive systems, trust, and regulatory alignment in medicine.",
-      type: "Keynote",
-      category: "Digital Health",
-      time: "Oct 12, 09:00 AM",
-      location: "Main Auditorium",
-      speaker: "Dr. Noor Al-Jabri",
-      image: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=80",
-    },
-    {
-      id: "genomics",
-      title: "Implementing Genomic Data in Pharmacy Practice",
-      description: "Practical workflows for translating genomic evidence into safer, more personalized care.",
-      type: "Workshop",
-      category: "Pharmacogenomics",
-      time: "Oct 12, 11:30 AM",
-      location: "Room SC-19",
-      speaker: "Prof. Sofia Chen",
-      image: "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80",
-    },
-    {
-      id: "ethics",
-      title: "Navigating Ethical Dilemmas in Rare Disease Treatments",
-      description: "A panel on equitable access, clinical urgency, and long-term patient outcomes.",
-      type: "Panel",
-      category: "Ethics",
-      time: "Oct 12, 02:00 PM",
-      location: "Symposium Hall C",
-      speaker: "Dr. Elena Vance",
-      image: "https://images.unsplash.com/photo-1515169067868-5387ec356754?auto=format&fit=crop&w=1200&q=80",
-    },
-  ],
+  speakers: algerianSpeakers.slice(0, 3),
 };
 
 export default function HomePage() {
@@ -118,13 +53,13 @@ export default function HomePage() {
             <div className="space-y-8">
               <div className="max-w-xl space-y-5">
                 <span className="inline-flex rounded-full border border-[#d8deea] bg-[#f7f9ff] px-4 py-2 font-label text-[11px] font-semibold uppercase tracking-[0.18em] text-[#566b8d]">
-                  Oct 15-18, 2024, Zurich, Switzerland
+                  {conferenceInfo.dates}, {conferenceInfo.location}
                 </span>
                 <h1 className="font-headline text-[68px] font-extrabold leading-[0.95] tracking-[-0.05em] text-primary">
-                  International <span className="text-[#7b8fb2]">Scientific</span> Conference 2024
+                  International <span className="text-[#7b8fb2]">Scientific</span> Conference 2026
                 </h1>
                 <p className="max-w-lg text-[18px] leading-8 text-[#6c7381]">
-                  Advancing global research through collaborative innovation. Join the world's leading minds in an interdisciplinary journey toward sustainable futures.
+                  A 2026 Algerian scientific gathering connecting national universities, research centres, and industry partners around AI, energy, data, and cybersecurity.
                 </p>
               </div>
               <div className="flex flex-wrap gap-4">
@@ -143,7 +78,7 @@ export default function HomePage() {
               <div className="overflow-hidden rounded-[24px] border border-[#2e5f94] bg-[#4f93d1] p-1 shadow-[0_24px_50px_rgba(0,18,41,0.14)]">
                 <img
                   src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=80"
-                  alt="Conference venue"
+                  alt="Algiers conference venue"
                   className="h-[420px] w-full rounded-[20px] object-cover"
                 />
               </div>
@@ -154,7 +89,7 @@ export default function HomePage() {
                   </div>
                   <div>
                     <p className="font-label text-xs font-semibold uppercase tracking-[0.18em] text-[#7c8594]">Key Focus</p>
-                    <p className="mt-1 text-sm leading-6 text-[#303947]">Sustainability in AI & Global Interdisciplinary Frameworks</p>
+                    <p className="mt-1 text-sm leading-6 text-[#303947]">Algerian research capacity, responsible AI, and sustainable technology</p>
                   </div>
                 </div>
               </div>
@@ -177,7 +112,7 @@ export default function HomePage() {
           <div className="content-wrap">
             <h2 className="font-headline text-[52px] font-extrabold tracking-[-0.04em] text-[#0b1320]">Core Research Themes</h2>
             <p className="mt-2 max-w-xl text-[17px] leading-8 text-[#6c7381]">
-              Exploring the frontiers of science through four primary pillars of innovation for 2024.
+              Exploring the frontiers of science through four applied research pillars for Algeria in 2026.
             </p>
 
             <div className="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
@@ -230,15 +165,15 @@ export default function HomePage() {
                     <div className="mt-8 grid grid-cols-3 gap-6 text-sm text-white/70">
                       <div>
                         <p className="font-label text-[11px] uppercase tracking-[0.18em]">Submission</p>
-                        <p className="mt-2 text-[22px] font-bold text-white">May 30, 2024</p>
+                        <p className="mt-2 text-[22px] font-bold text-white">Aug 31, 2026</p>
                       </div>
                       <div>
                         <p className="font-label text-[11px] uppercase tracking-[0.18em]">Review Result</p>
-                        <p className="mt-2 text-[22px] font-bold text-white">July 15, 2024</p>
+                        <p className="mt-2 text-[22px] font-bold text-white">Sep 30, 2026</p>
                       </div>
                       <div>
                         <p className="font-label text-[11px] uppercase tracking-[0.18em]">Final Camera-Ready</p>
-                        <p className="mt-2 text-[22px] font-bold text-white">Aug 20, 2024</p>
+                        <p className="mt-2 text-[22px] font-bold text-white">Oct 20, 2026</p>
                       </div>
                     </div>
                   </div>
@@ -251,14 +186,14 @@ export default function HomePage() {
               <Card className="rounded-[24px] border-0 bg-[#ffd48c] p-8 shadow-none">
                 <h3 className="font-headline text-[28px] font-bold text-primary">Publication Opportunities</h3>
                 <p className="mt-6 text-[16px] leading-8 text-[#5b4a30]">
-                  Selected papers will be indexed in leading IEEE and ACM journals with high impact factors.
+                  Selected papers will be recommended for partner proceedings and Algerian university research collections after peer review.
                 </p>
               </Card>
 
               <Card className="rounded-[24px] border-0 p-8 shadow-none">
                 <h3 className="font-headline text-[28px] font-bold text-primary">Global Networking</h3>
                 <p className="mt-4 text-[16px] leading-8 text-[#6c7381]">
-                  Connect with 1,500+ peers in specialized networking lounges.
+                  Connect with Algerian professors, doctoral students, engineers, and research laboratories from across the country.
                 </p>
                 <Link to="/explorer" className="mt-10 inline-flex font-label text-sm font-semibold text-primary">
                   Learn more
@@ -268,7 +203,7 @@ export default function HomePage() {
               <div className="overflow-hidden rounded-[24px]">
                 <img
                   src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1200&q=80"
-                  alt="Zurich"
+                  alt="Algiers"
                   className="h-full min-h-[240px] w-full object-cover"
                 />
               </div>
@@ -279,9 +214,9 @@ export default function HomePage() {
         <section className="bg-primary py-16 text-white">
           <div className="content-wrap flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
             <div className="max-w-xl">
-              <h2 className="font-headline text-[52px] font-extrabold leading-[1.02] tracking-[-0.04em]">Secure your place at ISCP 2024</h2>
+              <h2 className="font-headline text-[52px] font-extrabold leading-[1.02] tracking-[-0.04em]">Secure your place at ISCP 2026</h2>
               <p className="mt-4 text-[17px] leading-8 text-white/72">
-                Early bird registration ends in 14 days. Don’t miss the global gathering.
+                Early registration is open for researchers, doctoral students, and industry guests.
               </p>
             </div>
             <div className="flex flex-wrap gap-4">

@@ -6,44 +6,26 @@ import SessionCard from "../components/conference/SessionCard";
 import Button from "../components/ui/Button";
 import Input from "../components/ui/Input";
 import Select from "../components/ui/Select";
+import { agendaSessions, researchThemes } from "../data/conferenceData";
 
 const mockData = {
-  categories: ["Pharmacogenomics", "Digital Health", "Ethics in AI", "Oncology Updates"],
-  sessions: [
-    {
-      id: "clinical-ai",
-      title: "The Future of AI in Clinical Decision Support",
-      description: "Explore how adaptive clinical systems accelerate precision medicine while remaining human-centered.",
-      type: "Keynote",
-      category: "Digital Health",
-      time: "Oct 12, 09:00 AM",
-      location: "Main Auditorium",
-      speaker: "Dr. Noor Al-Jabri",
-      image: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=80",
-    },
-    {
-      id: "genomics",
-      title: "Implementing Genomic Data in Pharmacy Practice",
-      description: "A hands-on workshop covering the practical integration of pharmacogenomics into daily care.",
-      type: "Workshop",
-      category: "Pharmacogenomics",
-      time: "Oct 12, 11:30 AM",
-      location: "Room SC-19",
-      speaker: "Prof. Sofia Chen",
-      image: "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80",
-    },
-    {
-      id: "ethics",
-      title: "Navigating Ethical Dilemmas in Rare Disease Treatments",
-      description: "A discussion on balancing patient urgency, accessibility, and long-term evidence-building.",
-      type: "Panel",
-      category: "Ethics",
-      time: "Oct 12, 02:00 PM",
-      location: "Symposium Hall C",
-      speaker: "Dr. Elena Vance",
-      image: "https://images.unsplash.com/photo-1515169067868-5387ec356754?auto=format&fit=crop&w=1200&q=80",
-    },
-  ],
+  categories: researchThemes.map((theme) => theme.title),
+  sessions: agendaSessions.map((session, index) => ({
+    id: session.title.toLowerCase().replace(/[^a-z0-9]+/g, "-"),
+    title: session.title,
+    description: session.text,
+    type: session.tag,
+    category: researchThemes[index % researchThemes.length].title,
+    time: `Nov 12, ${session.time}`,
+    location: session.room,
+    speaker: session.speaker,
+    image: [
+      "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1515169067868-5387ec356754?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80",
+    ][index],
+  })),
 };
 
 export default function EventExplorerPage() {
@@ -64,7 +46,7 @@ export default function EventExplorerPage() {
             <div className="mx-auto max-w-4xl text-center">
               <h1 className="font-headline text-5xl font-extrabold">Discover ISCP Events</h1>
               <p className="mt-4 text-lg text-white/75">
-                Explore keynote sessions, workshops, and panels tailored to advancing clinical pharmacy research and practice.
+                Explore keynote sessions, workshops, and panels tailored to Algeria's 2026 research priorities.
               </p>
             </div>
             <div className="panel mx-auto mt-10 max-w-4xl rounded-[24px] bg-white p-4 text-ink">
